@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 218" role="img">
+<title>Nov 20 – Dec 19 · 57 contributions</title>
+<style>
+text{font:17px Arial,sans-serif;fill:#a7afbf}
+.big{font-size:62px;font-weight:600;letter-spacing:-3px;fill:#fafafa}
+.label{font-size:20px;fill:#eef0f6}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:draw 1.5s ease-out}
+@keyframes draw{from{stroke-dasharray:0 1}to{stroke-dasharray:1 1}}
+}
+</style>
+<rect width="760" height="218" rx="18" fill="#101218"/>
+
+<text x="28" y="39" class="label">57 contributions</text>
+<text x="732" y="39" text-anchor="end">Nov 20 – Dec 19</text>
+<rect x="32.9" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="56.4" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+<text x="63.2" y="200" text-anchor="middle">Nov 21</text>
+<rect x="79.9" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="103.3" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="126.8" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="150.3" y="135.4" width="13.6" height="36.6" rx="3" fill="#a5aeff"/>
+<text x="157.1" y="125.4" text-anchor="middle">6</text>
+
+<rect x="173.7" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="197.2" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="220.7" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+<text x="227.5" y="200" text-anchor="middle">Nov 28</text>
+<rect x="244.1" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="267.6" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="291.1" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="297.9" y="153.4" text-anchor="middle">1</text>
+
+<rect x="314.5" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="321.3" y="153.4" text-anchor="middle">1</text>
+
+<rect x="338" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="344.8" y="153.4" text-anchor="middle">1</text>
+
+<rect x="361.5" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="368.3" y="153.4" text-anchor="middle">1</text>
+
+<rect x="384.9" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="391.7" y="153.4" text-anchor="middle">1</text>
+<text x="391.7" y="200" text-anchor="middle">Dec 5</text>
+<rect x="408.4" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="431.9" y="152.2" width="13.6" height="19.8" rx="3" fill="#a5aeff"/>
+<text x="438.7" y="142.2" text-anchor="middle">3</text>
+
+<rect x="455.3" y="129.8" width="13.6" height="42.2" rx="3" fill="#a5aeff"/>
+<text x="462.1" y="119.8" text-anchor="middle">7</text>
+
+<rect x="478.8" y="152.2" width="13.6" height="19.8" rx="3" fill="#a5aeff"/>
+<text x="485.6" y="142.2" text-anchor="middle">3</text>
+
+<rect x="502.3" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="525.7" y="129.8" width="13.6" height="42.2" rx="3" fill="#a5aeff"/>
+<text x="532.5" y="119.8" text-anchor="middle">7</text>
+
+<rect x="549.2" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="556" y="153.4" text-anchor="middle">1</text>
+<text x="556" y="200" text-anchor="middle">Dec 12</text>
+<rect x="572.7" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="596.1" y="85" width="13.6" height="87" rx="3" fill="#fafafa"/>
+<text x="602.9" y="75" text-anchor="middle">15</text>
+
+<rect x="619.6" y="129.8" width="13.6" height="42.2" rx="3" fill="#a5aeff"/>
+<text x="626.4" y="119.8" text-anchor="middle">7</text>
+
+<rect x="643.1" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="649.9" y="153.4" text-anchor="middle">1</text>
+
+<rect x="666.5" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="673.3" y="153.4" text-anchor="middle">1</text>
+
+<rect x="690" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+<text x="696.8" y="200" text-anchor="middle">Dec 18</text>
+<rect x="713.5" y="163.4" width="13.6" height="8.6" rx="3" fill="#a5aeff"/>
+<text x="720.3" y="153.4" text-anchor="middle">1</text>
+
+</svg>

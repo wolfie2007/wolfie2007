@@ -1,285 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 342" aria-labelledby="title desc">
-<title id="title">589 GitHub contributions</title>
-<desc id="desc">Each spoke is one day, clockwise from the top. Bars show monthly totals. Hover, tap or tab through months to inspect them.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" role="img">
+<title>589 contributions in the past year. Running total above weekly counts.</title>
 <style>
-text{font-family:Arial,sans-serif;fill:#f6f4ed;pointer-events:none}
-.big{font-size:90px;font-weight:600;letter-spacing:-5px}
-.label{font-size:23px;letter-spacing:-.6px}
-.small{font-size:17px;fill:#b8b8bb}
-.center{font-size:43px;letter-spacing:-2px;text-anchor:middle}
-.tick{font-size:14px;fill:#b8b8bb}
-.month{cursor:pointer;outline:none}
-.month:is(:hover,:focus) .sector{fill:#ff8a5415}
-.month:is(:hover,:focus) .tick{fill:white}
-.month:focus-visible .sector{stroke:#ffbd78}
-.month .readout{display:none}
-.months:has(.month:is(:hover,:focus)) .data{opacity:.24}
-.months:has(.month:is(:hover,:focus)) + .overview{display:none}
-.months .month:hover .data,.months:not(:has(.month:hover)) .month:focus .data{opacity:1}
-.month:hover .readout,.months:not(:has(.month:hover)) .month:focus .readout{display:inline}
-.month:is(:focus,:hover) .data rect{fill:#ffbd78;stroke:#fff1db}
-@media(prefers-reduced-motion:no-preference){.data{transition:opacity .16s}}
+text{font:17px Arial,sans-serif;fill:#a7afbf}
+.big{font-size:62px;font-weight:600;letter-spacing:-3px;fill:#fafafa}
+.label{font-size:20px;fill:#eef0f6}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:draw 1.5s ease-out}
+@keyframes draw{from{stroke-dasharray:0 1}to{stroke-dasharray:1 1}}
+}
 </style>
+<rect width="760" height="254" rx="18" fill="#101218"/>
+
 <defs>
-<radialGradient id="heat" gradientUnits="userSpaceOnUse" cx="570" cy="171" r="141">
-<stop offset=".53" stop-color="#f64620"/><stop offset=".78" stop-color="#ff9845"/><stop offset="1" stop-color="#ffe2a1"/>
-</radialGradient>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#9c91ff" stop-opacity=".85"/><stop offset=".47" stop-color="#5d54ff" stop-opacity=".53"/><stop offset="1" stop-color="#3744fc" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="ink">
+<stop stop-color="#666fb6"/><stop offset=".6" stop-color="#c7c3ff"/><stop offset="1" stop-color="#fff"/>
+</linearGradient>
+<pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r=".75" fill="#101218"/>
+</pattern>
 </defs>
-<rect width="748" height="342" rx="20" fill="#101113"/>
-<circle cx="570" cy="171" r="66" stroke="#333438" fill="none"/>
-<g class="months"><g class="month" tabindex="0" role="group" aria-label="Dec 14, 2025 through Dec 31, 2025, 32 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M570.13,95L570.15,85L571.31,85.01L571.16,95.01Z"/><path fill="#46474b" d="M571.42,95.01L571.6,85.01L572.77,85.04L572.45,95.04Z"/><path fill="#46474b" d="M572.7,95.05L573.06,85.05L574.22,85.1L573.73,95.09Z"/><path fill="#46474b" d="M573.99,95.1L574.51,85.12L575.68,85.19L575.02,95.17Z"/><path fill="#46474b" d="M575.27,95.18L575.97,85.21L577.13,85.3L576.3,95.26Z"/><path fill="#46474b" d="M576.56,95.28L577.42,85.32L578.58,85.43L577.58,95.38Z"/><path fill="url(#heat)" d="M577.84,95.41L581.23,62.64L582.7,62.81L578.86,95.52Z"/><path fill="url(#heat)" d="M579.12,95.55L582.26,69.52L583.64,69.69L580.14,95.68Z"/><path fill="url(#heat)" d="M580.39,95.71L587.42,44.85L589.12,45.09L581.41,95.86Z"/><path fill="#46474b" d="M581.67,95.9L583.2,86.02L584.35,86.21L582.68,96.07Z"/><path fill="#46474b" d="M582.94,96.11L584.64,86.26L585.79,86.46L583.95,96.29Z"/><path fill="url(#heat)" d="M584.2,96.34L588.22,75.25L589.51,75.5L585.21,96.54Z"/><path fill="#46474b" d="M585.47,96.59L587.5,86.8L588.64,87.04L586.47,96.81Z"/><path fill="url(#heat)" d="M586.72,96.86L593.29,67.73L594.69,68.06L587.73,97.1Z"/><path fill="#46474b" d="M587.98,97.16L590.34,87.44L591.47,87.72L588.98,97.41Z"/><path fill="url(#heat)" d="M589.22,97.47L596.78,68.58L598.16,68.95L590.22,97.74Z"/><path fill="#46474b" d="M590.47,97.81L593.16,88.18L594.28,88.5L591.46,98.09Z"/><path fill="url(#heat)" d="M591.7,98.16L602.58,61.66L604.06,62.11L592.69,98.47Z"/></g>
-<path d="M570,103L570,98" stroke="#828188"/>
-
-<rect x="31" y="274.02" width="21.85" height="11.98" rx="2" fill="#ff7445"/>
-<text x="41.92" y="311" text-anchor="middle" class="tick">Dec</text>
-</g>
-<path d="M570,106L570,5A166 166 0 0 1 619.82,12.65L589.51,109A65 65 0 0 0 570,106Z" class="sector" fill="transparent"/>
-<rect x="28" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Dec 14 – Dec 31, 2025</text>
-<text x="24" y="126" class="big">32</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Dec 22 (13)</text>
-<text x="570" y="174" class="center">7</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Jan 1, 2026 through Jan 31, 2026, 0 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M592.93,98.54L595.95,89.01L597.06,89.37L593.91,98.86Z"/><path fill="#46474b" d="M594.16,98.94L597.34,89.46L598.44,89.84L595.13,99.28Z"/><path fill="#46474b" d="M595.37,99.36L598.71,89.93L599.81,90.33L596.34,99.71Z"/><path fill="#46474b" d="M596.58,99.8L600.08,90.43L601.17,90.85L597.55,100.17Z"/><path fill="#46474b" d="M597.79,100.26L601.44,90.95L602.52,91.39L598.74,100.64Z"/><path fill="#46474b" d="M598.98,100.74L602.79,91.5L603.87,91.95L599.93,101.14Z"/><path fill="#46474b" d="M600.17,101.24L604.13,92.06L605.2,92.53L601.11,101.66Z"/><path fill="#46474b" d="M601.34,101.76L605.47,92.65L606.52,93.14L602.28,102.19Z"/><path fill="#46474b" d="M602.51,102.3L606.79,93.27L607.84,93.77L603.44,102.75Z"/><path fill="#46474b" d="M603.67,102.86L608.1,93.9L609.14,94.42L604.59,103.33Z"/><path fill="#46474b" d="M604.82,103.44L609.4,94.56L610.43,95.1L605.73,103.92Z"/><path fill="#46474b" d="M605.96,104.04L610.69,95.23L611.71,95.79L606.86,104.54Z"/><path fill="#46474b" d="M607.09,104.66L611.97,95.93L612.98,96.51L607.98,105.17Z"/><path fill="#46474b" d="M608.2,105.3L613.23,96.66L614.23,97.25L609.09,105.82Z"/><path fill="#46474b" d="M609.31,105.96L614.48,97.4L615.48,98.01L610.19,106.5Z"/><path fill="#46474b" d="M610.41,106.63L615.72,98.16L616.71,98.79L611.28,107.19Z"/><path fill="#46474b" d="M611.49,107.33L616.95,98.95L617.92,99.59L612.35,107.89Z"/><path fill="#46474b" d="M612.56,108.04L618.16,99.75L619.13,100.41L613.41,108.62Z"/><path fill="#46474b" d="M613.62,108.77L619.36,100.58L620.31,101.25L614.46,109.36Z"/><path fill="#46474b" d="M614.67,109.51L620.55,101.42L621.49,102.12L615.5,110.13Z"/><path fill="#46474b" d="M615.71,110.28L621.72,102.29L622.65,103L616.52,110.9Z"/><path fill="#46474b" d="M616.73,111.06L622.88,103.18L623.79,103.9L617.54,111.7Z"/><path fill="#46474b" d="M617.74,111.86L624.02,104.08L624.92,104.82L618.53,112.51Z"/><path fill="#46474b" d="M618.73,112.68L625.14,105.01L626.03,105.76L619.52,113.35Z"/><path fill="#46474b" d="M619.71,113.51L626.25,105.95L627.13,106.72L620.49,114.19Z"/><path fill="#46474b" d="M620.68,114.36L627.35,106.91L628.21,107.69L621.44,115.06Z"/><path fill="#46474b" d="M621.63,115.23L628.42,107.89L629.27,108.69L622.38,115.93Z"/><path fill="#46474b" d="M622.57,116.11L629.48,108.89L630.32,109.7L623.31,116.83Z"/><path fill="#46474b" d="M623.49,117.01L630.53,109.91L631.35,110.73L624.22,117.74Z"/><path fill="#46474b" d="M624.4,117.92L631.55,110.94L632.36,111.78L625.11,118.67Z"/><path fill="#46474b" d="M625.29,118.85L632.56,111.99L633.36,112.84L625.99,119.61Z"/></g>
-<path d="M590.41,106.14L591.91,101.37" stroke="#828188"/>
-<text x="653.3" y="44.28" text-anchor="middle" class="tick">Jan</text>
-<rect x="58.85" y="286" width="21.85" height="2" rx="2" fill="#525257"/>
-
-</g>
-<path d="M589.51,109L619.82,12.65A166 166 0 0 1 692.48,58.95L617.96,127.13A65 65 0 0 0 589.51,109Z" class="sector" fill="transparent"/>
-<rect x="55.85" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Jan 1 – Jan 31, 2026</text>
-<text x="24" y="126" class="big">0</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">No activity</text>
-<text x="570" y="174" class="center">0</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Feb 1, 2026 through Feb 28, 2026, 0 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M626.16,119.8L633.55,113.06L634.33,113.93L626.85,120.56Z"/><path fill="#46474b" d="M627.02,120.75L634.52,114.14L635.29,115.02L627.7,121.53Z"/><path fill="#46474b" d="M627.86,121.73L635.48,115.24L636.23,116.14L628.53,122.52Z"/><path fill="#46474b" d="M628.69,122.71L636.41,116.36L637.15,117.27L629.34,123.51Z"/><path fill="#46474b" d="M629.5,123.72L637.33,117.49L638.05,118.41L630.13,124.53Z"/><path fill="#46474b" d="M630.29,124.73L638.22,118.64L638.93,119.57L630.91,125.55Z"/><path fill="#46474b" d="M631.07,125.76L639.1,119.8L639.79,120.75L631.67,126.59Z"/><path fill="#46474b" d="M631.82,126.8L639.96,120.98L640.63,121.93L632.42,127.64Z"/><path fill="#46474b" d="M632.56,127.85L640.8,122.17L641.45,123.14L633.14,128.7Z"/><path fill="#46474b" d="M633.29,128.92L641.61,123.38L642.25,124.35L633.85,129.78Z"/><path fill="#46474b" d="M633.99,130L642.41,124.6L643.03,125.58L634.54,130.87Z"/><path fill="#46474b" d="M634.67,131.08L643.18,125.83L643.79,126.83L635.21,131.96Z"/><path fill="#46474b" d="M635.34,132.19L643.94,127.08L644.53,128.08L635.86,133.07Z"/><path fill="#46474b" d="M635.99,133.3L644.67,128.34L645.24,129.35L636.49,134.2Z"/><path fill="#46474b" d="M636.62,134.42L645.38,129.61L645.94,130.63L637.11,135.33Z"/><path fill="#46474b" d="M637.23,135.55L646.07,130.89L646.61,131.92L637.7,136.47Z"/><path fill="#46474b" d="M637.82,136.7L646.74,132.18L647.26,133.23L638.28,137.62Z"/><path fill="#46474b" d="M638.39,137.85L647.39,133.49L647.89,134.54L638.83,138.78Z"/><path fill="#46474b" d="M638.94,139.01L648.01,134.81L648.5,135.87L639.37,139.95Z"/><path fill="#46474b" d="M639.47,140.19L648.61,136.13L649.08,137.2L639.88,141.13Z"/><path fill="#46474b" d="M639.98,141.37L649.19,137.47L649.64,138.54L640.38,142.32Z"/><path fill="#46474b" d="M640.48,142.56L649.75,138.81L650.18,139.9L640.86,143.51Z"/><path fill="#46474b" d="M640.95,143.75L650.28,140.17L650.69,141.26L641.31,144.72Z"/><path fill="#46474b" d="M641.4,144.96L650.79,141.53L651.19,142.63L641.75,145.93Z"/><path fill="#46474b" d="M641.83,146.17L651.28,142.91L651.65,144.01L642.16,147.15Z"/><path fill="#46474b" d="M642.24,147.39L651.75,144.29L652.1,145.4L642.55,148.37Z"/><path fill="#46474b" d="M642.63,148.62L652.19,145.67L652.52,146.79L642.93,149.61Z"/><path fill="#46474b" d="M643,149.85L652.6,147.07L652.92,148.19L643.28,150.84Z"/></g>
-<path d="M620.17,125.1L623.86,121.73" stroke="#828188"/>
-<text x="705.74" y="100.17" text-anchor="middle" class="tick">Feb</text>
-<rect x="86.69" y="286" width="21.85" height="2" rx="2" fill="#525257"/>
-
-</g>
-<path d="M617.96,127.13L692.48,58.95A166 166 0 0 1 730.13,127.24L632.7,153.87A65 65 0 0 0 617.96,127.13Z" class="sector" fill="transparent"/>
-<rect x="83.69" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Feb 1 – Feb 28, 2026</text>
-<text x="24" y="126" class="big">0</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">No activity</text>
-<text x="570" y="174" class="center">0</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Mar 1, 2026 through Mar 31, 2026, 0 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M643.35,151.09L653,148.47L653.29,149.6L643.61,152.09Z"/><path fill="#46474b" d="M643.67,152.34L653.37,149.88L653.65,151.01L643.92,153.34Z"/><path fill="#46474b" d="M643.98,153.59L653.71,151.3L653.97,152.43L644.21,154.59Z"/><path fill="#46474b" d="M644.26,154.84L654.03,152.72L654.27,153.86L644.47,155.85Z"/><path fill="#46474b" d="M644.53,156.1L654.33,154.14L654.55,155.29L644.72,157.11Z"/><path fill="#46474b" d="M644.77,157.37L654.6,155.57L654.81,156.72L644.94,158.38Z"/><path fill="#46474b" d="M644.99,158.63L654.85,157.01L655.04,158.16L645.15,159.65Z"/><path fill="#46474b" d="M645.19,159.91L655.08,158.45L655.24,159.6L645.33,160.93Z"/><path fill="#46474b" d="M645.36,161.18L655.28,159.89L655.42,161.05L645.49,162.2Z"/><path fill="#46474b" d="M645.52,162.46L655.46,161.33L655.58,162.49L645.63,163.48Z"/><path fill="#46474b" d="M645.65,163.74L655.61,162.78L655.71,163.94L645.74,164.76Z"/><path fill="#46474b" d="M645.76,165.02L655.73,164.23L655.82,165.4L645.84,166.05Z"/><path fill="#46474b" d="M645.85,166.3L655.84,165.69L655.9,166.85L645.91,167.33Z"/><path fill="#46474b" d="M645.92,167.59L655.91,167.14L655.96,168.31L645.96,168.62Z"/><path fill="#46474b" d="M645.97,168.88L655.97,168.6L655.99,169.76L645.99,169.91Z"/><path fill="#46474b" d="M646,170.16L655.99,170.05L656,171.22L646,171.19Z"/><path fill="#46474b" d="M646,171.45L656,171.51L655.98,172.67L645.99,172.48Z"/><path fill="#46474b" d="M645.98,172.74L655.98,172.97L655.94,174.13L645.95,173.77Z"/><path fill="#46474b" d="M645.94,174.02L655.93,174.42L655.88,175.59L645.89,175.05Z"/><path fill="#46474b" d="M645.88,175.31L655.86,175.88L655.79,177.04L645.81,176.34Z"/><path fill="#46474b" d="M645.79,176.59L655.77,177.33L655.67,178.49L645.71,177.62Z"/><path fill="#46474b" d="M645.69,177.88L655.65,178.78L655.53,179.94L645.59,178.9Z"/><path fill="#46474b" d="M645.56,179.16L655.5,180.23L655.37,181.39L645.44,180.18Z"/><path fill="#46474b" d="M645.41,180.44L655.33,181.68L655.18,182.83L645.28,181.46Z"/><path fill="#46474b" d="M645.24,181.71L655.14,183.12L654.97,184.27L645.09,182.73Z"/><path fill="#46474b" d="M645.05,182.98L654.92,184.56L654.73,185.71L644.88,184Z"/><path fill="#46474b" d="M644.84,184.25L654.68,186L654.47,187.14L644.65,185.27Z"/><path fill="#46474b" d="M644.6,185.52L654.42,187.43L654.19,188.57L644.4,186.53Z"/><path fill="#46474b" d="M644.34,186.78L654.13,188.86L653.88,189.99L644.12,187.79Z"/><path fill="#46474b" d="M644.07,188.04L653.81,190.28L653.54,191.41L643.83,189.04Z"/><path fill="#46474b" d="M643.77,189.29L653.47,191.7L653.18,192.82L643.51,190.29Z"/></g>
-<path d="M635.6,153.08L640.42,151.76" stroke="#828188"/>
-<text x="725" y="174.34" text-anchor="middle" class="tick">Mar</text>
-<rect x="114.54" y="286" width="21.85" height="2" rx="2" fill="#525257"/>
-<text x="125.46" y="311" text-anchor="middle" class="tick">Mar</text>
-</g>
-<path d="M632.7,153.87L730.13,127.24A166 166 0 0 1 730.49,213.4L632.84,187.6A65 65 0 0 0 632.7,153.87Z" class="sector" fill="transparent"/>
-<rect x="111.54" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Mar 1 – Mar 31, 2026</text>
-<text x="24" y="126" class="big">0</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">No activity</text>
-<text x="570" y="174" class="center">0</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Apr 1, 2026 through Apr 30, 2026, 0 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M643.45,190.54L653.11,193.11L652.8,194.23L643.17,191.53Z"/><path fill="#46474b" d="M643.1,191.78L652.72,194.51L652.4,195.63L642.82,192.77Z"/><path fill="#46474b" d="M642.74,193.01L652.31,195.91L651.97,197.02L642.44,194Z"/><path fill="#46474b" d="M642.36,194.24L651.88,197.3L651.52,198.41L642.04,195.22Z"/><path fill="#46474b" d="M641.96,195.46L651.42,198.68L651.04,199.78L641.62,196.44Z"/><path fill="#46474b" d="M641.53,196.68L650.94,200.06L650.54,201.15L641.18,197.64Z"/><path fill="#46474b" d="M641.09,197.89L650.44,201.42L650.02,202.51L640.72,198.85Z"/><path fill="#46474b" d="M640.62,199.09L649.91,202.78L649.47,203.86L640.23,200.04Z"/><path fill="#46474b" d="M640.13,200.28L649.36,204.13L648.91,205.2L639.73,201.22Z"/><path fill="#46474b" d="M639.63,201.46L648.79,205.47L648.32,206.53L639.21,202.4Z"/><path fill="#46474b" d="M639.1,202.64L648.2,206.8L647.7,207.85L638.67,203.57Z"/><path fill="#46474b" d="M638.56,203.8L647.58,208.12L647.07,209.16L638.11,204.73Z"/><path fill="#46474b" d="M637.99,204.96L646.94,209.43L646.41,210.46L637.53,205.88Z"/><path fill="#46474b" d="M637.41,206.1L646.28,210.72L645.73,211.75L636.93,207.01Z"/><path fill="#46474b" d="M636.8,207.24L645.59,212.01L645.03,213.03L636.31,208.14Z"/><path fill="#46474b" d="M636.18,208.37L644.89,213.28L644.31,214.29L635.67,209.26Z"/><path fill="#46474b" d="M635.54,209.48L644.16,214.55L643.56,215.55L635.01,210.37Z"/><path fill="#46474b" d="M634.88,210.59L643.41,215.8L642.8,216.79L634.33,211.46Z"/><path fill="#46474b" d="M634.2,211.68L642.64,217.03L642.01,218.01L633.64,212.55Z"/><path fill="#46474b" d="M633.5,212.76L641.85,218.26L641.21,219.22L632.93,213.62Z"/><path fill="#46474b" d="M632.78,213.83L641.04,219.47L640.38,220.42L632.2,214.68Z"/><path fill="#46474b" d="M632.05,214.89L640.21,220.66L639.53,221.61L631.45,215.72Z"/><path fill="#46474b" d="M631.3,215.93L639.36,221.84L638.67,222.78L630.68,216.76Z"/><path fill="#46474b" d="M630.53,216.96L638.49,223.01L637.78,223.93L629.9,217.78Z"/><path fill="#46474b" d="M629.74,217.98L637.6,224.16L636.87,225.07L629.1,218.79Z"/><path fill="#46474b" d="M628.93,218.99L636.69,225.3L635.95,226.2L628.28,219.78Z"/><path fill="#46474b" d="M628.11,219.98L635.76,226.42L635,227.31L627.44,220.76Z"/><path fill="#46474b" d="M627.28,220.95L634.81,227.53L634.04,228.4L626.59,221.73Z"/><path fill="#46474b" d="M626.42,221.92L633.85,228.62L633.06,229.48L625.73,222.68Z"/><path fill="#46474b" d="M625.55,222.87L632.86,229.69L632.06,230.54L624.84,223.61Z"/></g>
-<path d="M635.74,188.37L640.58,189.64" stroke="#828188"/>
-<text x="705.1" y="250.98" text-anchor="middle" class="tick">Apr</text>
-<rect x="142.38" y="286" width="21.85" height="2" rx="2" fill="#525257"/>
-
-</g>
-<path d="M632.84,187.6L730.49,213.4A166 166 0 0 1 689.59,286.12L616.83,216.08A65 65 0 0 0 632.84,187.6Z" class="sector" fill="transparent"/>
-<rect x="139.38" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Apr 1 – Apr 30, 2026</text>
-<text x="24" y="126" class="big">0</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">No activity</text>
-<text x="570" y="174" class="center">0</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="May 1, 2026 through May 31, 2026, 3 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M624.66,223.8L631.86,230.75L631.04,231.58L623.94,224.53Z"/><path fill="#46474b" d="M623.76,224.72L630.84,231.79L630.01,232.6L623.03,225.44Z"/><path fill="#46474b" d="M622.85,225.62L629.8,232.81L628.96,233.61L622.1,226.33Z"/><path fill="#46474b" d="M621.91,226.51L628.74,233.81L627.89,234.6L621.16,227.21Z"/><path fill="#46474b" d="M620.97,227.38L627.67,234.8L626.8,235.57L620.2,228.06Z"/><path fill="#46474b" d="M620,228.23L626.58,235.76L625.7,236.52L619.22,228.91Z"/><path fill="#46474b" d="M619.03,229.07L625.48,236.71L624.58,237.46L618.24,229.73Z"/><path fill="#46474b" d="M618.04,229.89L624.36,237.64L623.45,238.37L617.23,230.54Z"/><path fill="#46474b" d="M617.03,230.7L623.22,238.55L622.3,239.27L616.22,231.33Z"/><path fill="#46474b" d="M616.01,231.49L622.07,239.45L621.14,240.14L615.19,232.1Z"/><path fill="#46474b" d="M614.98,232.26L620.9,240.32L619.96,241L614.15,232.86Z"/><path fill="url(#heat)" d="M613.94,233.01L631.21,257.38L630.03,258.2L613.1,233.6Z"/><path fill="#46474b" d="M612.88,233.75L618.53,242L617.56,242.65L612.03,234.32Z"/><path fill="#46474b" d="M611.81,234.46L617.32,242.81L616.34,243.45L610.95,235.02Z"/><path fill="#46474b" d="M610.73,235.16L616.09,243.6L615.11,244.22L609.86,235.71Z"/><path fill="#46474b" d="M609.64,235.84L614.86,244.37L613.86,244.98L608.76,236.37Z"/><path fill="#46474b" d="M608.54,236.5L613.61,245.12L612.6,245.71L607.65,237.02Z"/><path fill="#46474b" d="M607.42,237.15L612.35,245.85L611.33,246.42L606.52,237.65Z"/><path fill="#46474b" d="M606.3,237.77L611.07,246.56L610.05,247.11L605.39,238.26Z"/><path fill="#46474b" d="M605.16,238.38L609.79,247.24L608.75,247.77L604.24,238.85Z"/><path fill="#46474b" d="M604.01,238.96L608.49,247.91L607.45,248.42L603.09,239.42Z"/><path fill="#46474b" d="M602.86,239.53L607.18,248.55L606.13,249.04L601.93,239.97Z"/><path fill="#46474b" d="M601.69,240.08L605.86,249.16L604.8,249.64L600.76,240.5Z"/><path fill="#46474b" d="M600.52,240.6L604.54,249.76L603.47,250.22L599.57,241.01Z"/><path fill="#46474b" d="M599.34,241.11L603.2,250.33L602.12,250.78L598.38,241.5Z"/><path fill="#46474b" d="M598.14,241.6L601.85,250.89L600.76,251.31L597.19,241.97Z"/><path fill="#46474b" d="M596.95,242.06L600.49,251.41L599.4,251.82L595.98,242.42Z"/><path fill="#46474b" d="M595.74,242.51L599.12,251.92L598.03,252.31L594.77,242.85Z"/><path fill="#46474b" d="M594.52,242.93L597.75,252.4L596.64,252.77L593.55,243.26Z"/><path fill="#46474b" d="M593.3,243.34L596.37,252.86L595.26,253.21L592.32,243.65Z"/><path fill="#46474b" d="M592.07,243.72L594.98,253.29L593.86,253.62L591.09,244.02Z"/></g>
-<path d="M618.99,218.16L622.59,221.63" stroke="#828188"/>
-<text x="649.95" y="307.79" text-anchor="middle" class="tick">May</text>
-<rect x="170.23" y="284.88" width="21.85" height="2" rx="2" fill="#ff7445"/>
-
-</g>
-<path d="M616.83,216.08L689.59,286.12A166 166 0 0 1 615.79,330.56L587.93,233.48A65 65 0 0 0 616.83,216.08Z" class="sector" fill="transparent"/>
-<rect x="167.23" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">May 1 – May 31, 2026</text>
-<text x="24" y="126" class="big">3</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · May 12 (3)</text>
-<text x="570" y="174" class="center">1</text>
-<text x="570" y="197" text-anchor="middle" class="small">active day</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Jun 1, 2026 through Jun 30, 2026, 19 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M590.84,244.09L593.58,253.7L592.46,254.02L589.85,244.36Z"/><path fill="#46474b" d="M589.6,244.43L592.18,254.09L591.05,254.38L588.6,244.69Z"/><path fill="#46474b" d="M588.35,244.75L590.77,254.46L589.63,254.73L587.35,244.99Z"/><path fill="#46474b" d="M587.1,245.05L589.35,254.79L588.21,255.05L586.09,245.28Z"/><path fill="#46474b" d="M585.84,245.33L587.93,255.11L586.79,255.35L584.83,245.54Z"/><path fill="#46474b" d="M584.58,245.59L586.5,255.4L585.36,255.62L583.57,245.78Z"/><path fill="#46474b" d="M583.32,245.82L585.07,255.67L583.92,255.87L582.3,246Z"/><path fill="#46474b" d="M582.05,246.04L583.63,255.91L582.48,256.09L581.03,246.2Z"/><path fill="#46474b" d="M580.78,246.23L582.19,256.13L581.04,256.29L579.76,246.37Z"/><path fill="#46474b" d="M579.5,246.4L580.75,256.33L579.59,256.46L578.48,246.53Z"/><path fill="#46474b" d="M578.22,246.55L579.3,256.5L578.14,256.61L577.2,246.66Z"/><path fill="#46474b" d="M576.94,246.68L577.85,256.64L576.69,256.74L575.91,246.77Z"/><path fill="#46474b" d="M575.66,246.79L576.4,256.76L575.24,256.84L574.63,246.86Z"/><path fill="#46474b" d="M574.37,246.87L574.95,256.86L573.79,256.92L573.35,246.93Z"/><path fill="#46474b" d="M573.09,246.94L573.49,256.93L572.33,256.97L572.06,246.97Z"/><path fill="#46474b" d="M571.8,246.98L572.04,256.98L570.87,257L570.77,247Z"/><path fill="#46474b" d="M570.51,247L570.58,257L569.42,257L569.49,247Z"/><path fill="#46474b" d="M569.23,247L569.13,257L567.96,256.98L568.2,246.98Z"/><path fill="#46474b" d="M567.94,246.97L567.67,256.97L566.51,256.93L566.91,246.94Z"/><path fill="url(#heat)" d="M566.65,246.93L565.71,268.37L564.39,268.31L565.63,246.87Z"/><path fill="url(#heat)" d="M565.37,246.86L561.96,302.63L560.18,302.51L564.34,246.79Z"/><path fill="#46474b" d="M564.09,246.77L563.31,256.74L562.15,256.64L563.06,246.68Z"/><path fill="#46474b" d="M562.8,246.66L561.86,256.61L560.7,256.5L561.78,246.55Z"/><path fill="#46474b" d="M561.52,246.53L560.41,256.46L559.25,256.33L560.5,246.4Z"/><path fill="#46474b" d="M560.24,246.37L558.96,256.29L557.81,256.13L559.22,246.23Z"/><path fill="url(#heat)" d="M558.97,246.2L555.16,272.14L553.8,271.93L557.95,246.04Z"/><path fill="#46474b" d="M557.7,246L556.08,255.87L554.93,255.67L556.68,245.82Z"/><path fill="#46474b" d="M556.43,245.78L554.64,255.62L553.5,255.4L555.42,245.59Z"/><path fill="#46474b" d="M555.17,245.54L553.21,255.35L552.07,255.11L554.16,245.33Z"/><path fill="#46474b" d="M553.91,245.28L551.79,255.05L550.65,254.79L552.9,245.05Z"/></g>
-<path d="M588.76,236.36L590.13,241.17" stroke="#828188"/>
-<text x="573.94" y="329.95" text-anchor="middle" class="tick">Jun</text>
-<rect x="198.08" y="278.89" width="21.85" height="7.11" rx="2" fill="#ff7445"/>
-<text x="209" y="311" text-anchor="middle" class="tick">Jun</text>
-</g>
-<path d="M587.93,233.48L615.79,330.56A166 166 0 0 1 532.38,332.68L555.27,234.31A65 65 0 0 0 587.93,233.48Z" class="sector" fill="transparent"/>
-<rect x="195.08" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Jun 1 – Jun 30, 2026</text>
-<text x="24" y="126" class="big">19</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Jun 21 (16)</text>
-<text x="570" y="174" class="center">3</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Jul 1, 2026 through Jul 31, 2026, 171 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M552.65,244.99L550.37,254.73L549.23,254.46L551.65,244.75Z"/><path fill="#46474b" d="M551.4,244.69L548.95,254.38L547.82,254.09L550.4,244.43Z"/><path fill="#46474b" d="M550.15,244.36L547.54,254.02L546.42,253.7L549.16,244.09Z"/><path fill="#46474b" d="M548.91,244.02L546.14,253.62L545.02,253.29L547.93,243.72Z"/><path fill="#46474b" d="M547.68,243.65L544.74,253.21L543.63,252.86L546.7,243.34Z"/><path fill="#46474b" d="M546.45,243.26L543.36,252.77L542.25,252.4L545.48,242.93Z"/><path fill="#46474b" d="M545.23,242.85L541.97,252.31L540.88,251.92L544.26,242.51Z"/><path fill="#46474b" d="M544.02,242.42L540.6,251.82L539.51,251.41L543.05,242.06Z"/><path fill="#46474b" d="M542.81,241.97L539.24,251.31L538.15,250.89L541.86,241.6Z"/><path fill="url(#heat)" d="M541.62,241.5L533.6,261.42L532.38,260.91L540.66,241.11Z"/><path fill="#46474b" d="M540.43,241.01L536.53,250.22L535.46,249.76L539.48,240.6Z"/><path fill="#46474b" d="M539.24,240.5L535.2,249.64L534.14,249.16L538.31,240.08Z"/><path fill="#46474b" d="M538.07,239.97L533.87,249.04L532.82,248.55L537.14,239.53Z"/><path fill="#46474b" d="M536.91,239.42L532.55,248.42L531.51,247.91L535.99,238.96Z"/><path fill="url(#heat)" d="M535.76,238.85L526.08,258.01L524.91,257.41L534.84,238.38Z"/><path fill="url(#heat)" d="M534.61,238.26L524.61,257.26L523.45,256.63L533.7,237.77Z"/><path fill="url(#heat)" d="M533.48,237.65L504.02,291.4L502.4,290.49L532.58,237.15Z"/><path fill="url(#heat)" d="M532.35,237.02L500.75,292.44L499.12,291.49L531.46,236.5Z"/><path fill="url(#heat)" d="M531.24,236.37L520.29,254.84L519.16,254.16L530.36,235.84Z"/><path fill="url(#heat)" d="M530.14,235.71L518.88,253.99L517.76,253.29L529.27,235.16Z"/><path fill="url(#heat)" d="M529.05,235.02L511.3,262.77L510.06,261.97L528.19,234.46Z"/><path fill="url(#heat)" d="M527.97,234.32L494.8,284.3L493.27,283.27L527.12,233.75Z"/><path fill="#46474b" d="M526.9,233.6L521.23,241.84L520.28,241.17L526.06,233.01Z"/><path fill="url(#heat)" d="M525.85,232.86L508.5,257.17L507.34,256.33L525.02,232.26Z"/><path fill="url(#heat)" d="M524.81,232.1L491.59,277.03L490.16,275.96L523.99,231.49Z"/><path fill="url(#heat)" d="M523.78,231.33L487.3,278.95L485.84,277.82L522.97,230.7Z"/><path fill="url(#heat)" d="M522.77,230.54L489.88,271.99L488.52,270.9L521.96,229.89Z"/><path fill="url(#heat)" d="M521.76,229.73L480.51,279.96L479.04,278.74L520.97,229.07Z"/><path fill="url(#heat)" d="M520.78,228.91L494.65,259.64L493.45,258.61L520,228.23Z"/><path fill="url(#heat)" d="M519.8,228.06L491.77,259.93L490.58,258.86L519.03,227.38Z"/><path fill="url(#heat)" d="M518.84,227.21L486.51,262.73L485.28,261.59L518.09,226.51Z"/></g>
-<path d="M554.59,237.23L553.45,242.1" stroke="#828188"/>
-<text x="496.9" y="311.68" text-anchor="middle" class="tick">Jul</text>
-<rect x="225.92" y="222" width="21.85" height="64" rx="2" fill="#ff7445"/>
-
-</g>
-<path d="M555.27,234.31L532.38,332.68A166 166 0 0 1 456.41,292.05L525.52,218.4A65 65 0 0 0 555.27,234.31Z" class="sector" fill="transparent"/>
-<rect x="222.92" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Jul 1 – Jul 31, 2026</text>
-<text x="24" y="126" class="big">171</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Jul 28 (23)</text>
-<text x="570" y="174" class="center">17</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Aug 1, 2026 through Aug 31, 2026, 137 contributions">
-<g class="data">
-<g><path fill="url(#heat)" d="M517.9,226.33L491.79,254.06L490.67,253L517.15,225.62Z"/><path fill="url(#heat)" d="M516.97,225.44L477.98,265.46L476.71,264.21L516.24,224.72Z"/><path fill="url(#heat)" d="M516.06,224.53L485.93,254.43L484.81,253.28L515.34,223.8Z"/><path fill="url(#heat)" d="M515.16,223.61L496.24,241.76L495.28,240.76L514.45,222.87Z"/><path fill="url(#heat)" d="M514.27,222.68L484.69,250.11L483.63,248.95L513.58,221.92Z"/><path fill="url(#heat)" d="M513.41,221.73L478.95,252.61L477.86,251.37L512.72,220.95Z"/><path fill="url(#heat)" d="M512.56,220.76L485.61,244.1L484.63,242.95L511.89,219.98Z"/><path fill="url(#heat)" d="M511.72,219.78L477.67,248.28L476.63,247.02L511.07,218.99Z"/><path fill="url(#heat)" d="M510.9,218.79L494.21,232.29L493.39,231.25L510.26,217.98Z"/><path fill="url(#heat)" d="M510.1,217.78L493.18,230.99L492.38,229.95L509.47,216.96Z"/><path fill="url(#heat)" d="M509.32,216.76L485.47,234.74L484.62,233.59L508.7,215.93Z"/><path fill="url(#heat)" d="M508.55,215.72L474.24,240.7L473.31,239.39L507.95,214.89Z"/><path fill="url(#heat)" d="M507.8,214.68L471.46,240.2L470.54,238.85L507.22,213.83Z"/><path fill="url(#heat)" d="M507.07,213.62L475.53,234.98L474.68,233.69L506.5,212.76Z"/><path fill="url(#heat)" d="M506.36,212.55L474.46,233.37L473.63,232.07L505.8,211.68Z"/><path fill="#46474b" d="M505.67,211.46L497.2,216.79L496.59,215.8L505.12,210.59Z"/><path fill="#46474b" d="M504.99,210.37L496.44,215.55L495.84,214.55L504.46,209.48Z"/><path fill="#46474b" d="M504.33,209.26L495.69,214.29L495.11,213.28L503.82,208.37Z"/><path fill="#46474b" d="M503.69,208.14L494.97,213.03L494.41,212.01L503.2,207.24Z"/><path fill="#46474b" d="M503.07,207.01L494.27,211.75L493.72,210.72L502.59,206.1Z"/><path fill="url(#heat)" d="M502.47,205.88L483.4,215.73L482.8,214.55L502.01,204.96Z"/><path fill="url(#heat)" d="M501.89,204.73L455.88,227.51L455.12,225.96L501.44,203.8Z"/><path fill="url(#heat)" d="M501.33,203.57L454.94,225.57L454.21,224.01L500.9,202.64Z"/><path fill="#46474b" d="M500.79,202.4L491.68,206.53L491.21,205.47L500.37,201.46Z"/><path fill="#46474b" d="M500.27,201.22L491.09,205.2L490.64,204.13L499.87,200.28Z"/><path fill="url(#heat)" d="M499.77,200.04L475.54,210.06L475.02,208.77L499.38,199.09Z"/><path fill="url(#heat)" d="M499.28,198.85L479.31,206.71L478.83,205.48L498.91,197.89Z"/><path fill="url(#heat)" d="M498.82,197.64L478.72,205.17L478.26,203.93L498.47,196.68Z"/><path fill="#46474b" d="M498.38,196.44L488.96,199.78L488.58,198.68L498.04,195.46Z"/><path fill="#46474b" d="M497.96,195.22L488.48,198.41L488.12,197.3L497.64,194.24Z"/><path fill="url(#heat)" d="M497.56,194L455.24,207.43L454.76,205.87L497.26,193.01Z"/></g>
-<path d="M523.47,220.59L520.05,224.23" stroke="#828188"/>
-<text x="438.24" y="256.63" text-anchor="middle" class="tick">Aug</text>
-<rect x="253.77" y="234.73" width="21.85" height="51.27" rx="2" fill="#ff7445"/>
-
-</g>
-<path d="M525.52,218.4L456.41,292.05A166 166 0 0 1 411.03,218.81L507.75,189.72A65 65 0 0 0 525.52,218.4Z" class="sector" fill="transparent"/>
-<rect x="250.77" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Aug 1 – Aug 31, 2026</text>
-<text x="24" y="126" class="big">137</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Aug 2 (16)</text>
-<text x="570" y="174" class="center">22</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Sep 1, 2026 through Sep 30, 2026, 123 contributions">
-<g class="data">
-<g><path fill="url(#heat)" d="M497.18,192.77L472.06,200.27L471.68,198.94L496.9,191.78Z"/><path fill="url(#heat)" d="M496.83,191.53L471.58,198.61L471.22,197.27L496.55,190.54Z"/><path fill="#46474b" d="M496.49,190.29L486.82,192.82L486.53,191.7L496.23,189.29Z"/><path fill="#46474b" d="M496.17,189.04L486.46,191.41L486.19,190.28L495.93,188.04Z"/><path fill="url(#heat)" d="M495.88,187.79L463.75,195.06L463.44,193.62L495.66,186.78Z"/><path fill="url(#heat)" d="M495.6,186.53L466.37,192.63L466.09,191.22L495.4,185.52Z"/><path fill="url(#heat)" d="M495.35,185.27L457.94,192.42L457.66,190.9L495.16,184.25Z"/><path fill="url(#heat)" d="M495.12,184L469.29,188.48L469.06,187.12L494.95,182.98Z"/><path fill="url(#heat)" d="M494.91,182.73L469.01,186.78L468.8,185.41L494.76,181.71Z"/><path fill="url(#heat)" d="M494.72,181.46L459.42,186.36L459.22,184.86L494.59,180.44Z"/><path fill="url(#heat)" d="M494.56,180.18L456.74,184.78L456.57,183.25L494.44,179.16Z"/><path fill="url(#heat)" d="M494.41,178.9L458.96,182.61L458.81,181.1L494.31,177.88Z"/><path fill="url(#heat)" d="M494.29,177.62L443.13,182.09L443,180.37L494.21,176.59Z"/><path fill="url(#heat)" d="M494.19,176.34L453.94,179.17L453.84,177.6L494.12,175.31Z"/><path fill="url(#heat)" d="M494.11,175.05L446.14,177.61L446.06,175.94L494.06,174.02Z"/><path fill="url(#heat)" d="M494.05,173.77L439.67,175.75L439.62,173.98L494.02,172.74Z"/><path fill="url(#heat)" d="M494.01,172.48L472.55,172.9L472.53,171.58L494,171.45Z"/><path fill="#46474b" d="M494,171.19L484,171.22L484.01,170.05L494,170.16Z"/><path fill="url(#heat)" d="M494.01,169.91L464.15,169.48L464.18,168.04L494.03,168.88Z"/><path fill="url(#heat)" d="M494.04,168.62L444.33,167.06L444.4,165.36L494.08,167.59Z"/><path fill="url(#heat)" d="M494.09,167.33L456.04,165.5L456.13,163.95L494.15,166.3Z"/><path fill="url(#heat)" d="M494.16,166.05L472.74,164.65L472.83,163.33L494.24,165.02Z"/><path fill="#46474b" d="M494.26,164.76L484.29,163.94L484.39,162.78L494.35,163.74Z"/><path fill="url(#heat)" d="M494.37,163.48L461.6,160.22L461.75,158.76L494.48,162.46Z"/><path fill="url(#heat)" d="M494.51,162.2L452.36,157.29L452.56,155.7L494.64,161.18Z"/><path fill="url(#heat)" d="M494.67,160.93L473.39,158.08L473.58,156.77L494.81,159.91Z"/><path fill="url(#heat)" d="M494.85,159.65L473.62,156.45L473.83,155.14L495.01,158.63Z"/><path fill="url(#heat)" d="M495.06,158.38L465.61,153.42L465.85,152.01L495.23,157.37Z"/><path fill="#46474b" d="M495.28,157.11L485.45,155.29L485.67,154.14L495.47,156.1Z"/><path fill="#46474b" d="M495.53,155.85L485.73,153.86L485.97,152.72L495.74,154.84Z"/></g>
-<path d="M504.88,190.58L500.09,192.02" stroke="#828188"/>
-<text x="415.11" y="180.9" text-anchor="middle" class="tick">Sep</text>
-<rect x="281.62" y="239.96" width="21.85" height="46.04" rx="2" fill="#ff7445"/>
-<text x="292.54" y="311" text-anchor="middle" class="tick">Sep</text>
-</g>
-<path d="M507.75,189.72L411.03,218.81A166 166 0 0 1 407.85,135.43L506.51,157.07A65 65 0 0 0 507.75,189.72Z" class="sector" fill="transparent"/>
-<rect x="278.62" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Sep 1 – Sep 30, 2026</text>
-<text x="24" y="126" class="big">123</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Sep 16 (15)</text>
-<text x="570" y="174" class="center">24</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Oct 1, 2026 through Oct 31, 2026, 45 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M495.79,154.59L486.03,152.43L486.29,151.3L496.02,153.59Z"/><path fill="#46474b" d="M496.08,153.34L486.35,151.01L486.63,149.88L496.33,152.34Z"/><path fill="#46474b" d="M496.39,152.09L486.71,149.6L487,148.47L496.65,151.09Z"/><path fill="#46474b" d="M496.72,150.84L487.08,148.19L487.4,147.07L497,149.85Z"/><path fill="#46474b" d="M497.07,149.61L487.48,146.79L487.81,145.67L497.37,148.62Z"/><path fill="#46474b" d="M497.45,148.37L487.9,145.4L488.25,144.29L497.76,147.39Z"/><path fill="url(#heat)" d="M497.84,147.15L477.46,140.41L477.88,139.16L498.17,146.17Z"/><path fill="#46474b" d="M498.25,145.93L488.81,142.63L489.21,141.53L498.6,144.96Z"/><path fill="#46474b" d="M498.69,144.72L489.31,141.26L489.72,140.17L499.05,143.75Z"/><path fill="#46474b" d="M499.14,143.51L489.82,139.9L490.25,138.81L499.52,142.56Z"/><path fill="#46474b" d="M499.62,142.32L490.36,138.54L490.81,137.47L500.02,141.37Z"/><path fill="#46474b" d="M500.12,141.13L490.92,137.2L491.39,136.13L500.53,140.19Z"/><path fill="url(#heat)" d="M500.63,139.95L473.37,127.75L473.97,126.45L501.06,139.01Z"/><path fill="url(#heat)" d="M501.17,138.78L477.42,127.67L478.02,126.42L501.61,137.85Z"/><path fill="url(#heat)" d="M501.72,137.62L460.16,117.3L460.9,115.82L502.18,136.7Z"/><path fill="url(#heat)" d="M502.3,136.47L478.94,124.56L479.58,123.33L502.77,135.55Z"/><path fill="url(#heat)" d="M502.89,135.33L458.98,111.99L459.79,110.49L503.38,134.42Z"/><path fill="url(#heat)" d="M503.51,134.2L484.72,123.8L485.37,122.65L504.01,133.3Z"/><path fill="#46474b" d="M504.14,133.07L495.47,128.08L496.06,127.08L504.66,132.19Z"/><path fill="url(#heat)" d="M504.79,131.96L486.37,120.94L487.06,119.81L505.33,131.08Z"/><path fill="url(#heat)" d="M505.46,130.87L477.49,113.47L478.28,112.22L506.01,130Z"/><path fill="url(#heat)" d="M506.15,129.78L481.06,113.58L481.85,112.38L506.71,128.92Z"/><path fill="url(#heat)" d="M506.86,128.7L485.07,114.11L485.85,112.97L507.44,127.85Z"/><path fill="url(#heat)" d="M507.58,127.64L483.06,110.6L483.88,109.43L508.18,126.8Z"/><path fill="#46474b" d="M508.33,126.59L500.21,120.75L500.9,119.8L508.93,125.76Z"/><path fill="#46474b" d="M509.09,125.55L501.07,119.57L501.78,118.64L509.71,124.73Z"/><path fill="#46474b" d="M509.87,124.53L501.95,118.41L502.67,117.49L510.5,123.72Z"/><path fill="#46474b" d="M510.66,123.51L502.85,117.27L503.59,116.36L511.31,122.71Z"/><path fill="#46474b" d="M511.47,122.52L503.77,116.14L504.52,115.24L512.14,121.73Z"/><path fill="url(#heat)" d="M512.3,121.53L496.01,107.56L496.87,106.56L512.98,120.75Z"/><path fill="#46474b" d="M513.15,120.56L505.67,113.93L506.45,113.06L513.84,119.8Z"/></g>
-<path d="M503.58,156.43L498.7,155.36" stroke="#828188"/>
-<text x="432.4" y="103.64" text-anchor="middle" class="tick">Oct</text>
-<rect x="309.46" y="269.16" width="21.85" height="16.84" rx="2" fill="#ff7445"/>
-
-</g>
-<path d="M506.51,157.07L407.85,135.43A166 166 0 0 1 447.52,58.95L522.04,127.13A65 65 0 0 0 506.51,157.07Z" class="sector" fill="transparent"/>
-<rect x="306.46" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Oct 1 – Oct 31, 2026</text>
-<text x="24" y="126" class="big">45</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Oct 17 (12)</text>
-<text x="570" y="174" class="center">13</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Nov 1, 2026 through Nov 30, 2026, 8 contributions">
-<g class="data">
-<g><path fill="#46474b" d="M514.01,119.61L506.64,112.84L507.44,111.99L514.71,118.85Z"/><path fill="#46474b" d="M514.89,118.67L507.64,111.78L508.45,110.94L515.6,117.92Z"/><path fill="#46474b" d="M515.78,117.74L508.65,110.73L509.47,109.91L516.51,117.01Z"/><path fill="#46474b" d="M516.69,116.83L509.68,109.7L510.52,108.89L517.43,116.11Z"/><path fill="#46474b" d="M517.62,115.93L510.73,108.69L511.58,107.89L518.37,115.23Z"/><path fill="#46474b" d="M518.56,115.06L511.79,107.69L512.65,106.91L519.32,114.36Z"/><path fill="#46474b" d="M519.51,114.19L512.87,106.72L513.75,105.95L520.29,113.51Z"/><path fill="#46474b" d="M520.48,113.35L513.97,105.76L514.86,105.01L521.27,112.68Z"/><path fill="#46474b" d="M521.47,112.51L515.08,104.82L515.98,104.08L522.26,111.86Z"/><path fill="#46474b" d="M522.46,111.7L516.21,103.9L517.12,103.18L523.27,111.06Z"/><path fill="#46474b" d="M523.48,110.9L517.35,103L518.28,102.29L524.29,110.28Z"/><path fill="#46474b" d="M524.5,110.13L518.51,102.12L519.45,101.42L525.33,109.51Z"/><path fill="#46474b" d="M525.54,109.36L519.69,101.25L520.64,100.58L526.38,108.77Z"/><path fill="#46474b" d="M526.59,108.62L520.87,100.41L521.84,99.75L527.44,108.04Z"/><path fill="#46474b" d="M527.65,107.89L522.08,99.59L523.05,98.95L528.51,107.33Z"/><path fill="url(#heat)" d="M528.72,107.19L514.49,85.17L515.65,84.43L529.59,106.63Z"/><path fill="#46474b" d="M529.81,106.5L524.52,98.01L525.52,97.4L530.69,105.96Z"/><path fill="#46474b" d="M530.91,105.82L525.77,97.25L526.77,96.66L531.8,105.3Z"/><path fill="#46474b" d="M532.02,105.17L527.02,96.51L528.03,95.93L532.91,104.66Z"/><path fill="#46474b" d="M533.14,104.54L528.29,95.79L529.31,95.23L534.04,104.04Z"/><path fill="#46474b" d="M534.27,103.92L529.57,95.1L530.6,94.56L535.18,103.44Z"/><path fill="#46474b" d="M535.41,103.33L530.86,94.42L531.9,93.9L536.33,102.86Z"/><path fill="#46474b" d="M536.56,102.75L532.16,93.77L533.21,93.27L537.49,102.3Z"/><path fill="#46474b" d="M537.72,102.19L533.48,93.14L534.53,92.65L538.66,101.76Z"/><path fill="url(#heat)" d="M538.89,101.66L523.3,66.9L524.72,66.28L539.83,101.24Z"/><path fill="#46474b" d="M540.07,101.14L536.13,91.95L537.21,91.5L541.02,100.74Z"/><path fill="#46474b" d="M541.26,100.64L537.48,91.39L538.56,90.95L542.21,100.26Z"/><path fill="#46474b" d="M542.45,100.17L538.83,90.85L539.92,90.43L543.42,99.8Z"/><path fill="#46474b" d="M543.66,99.71L540.19,90.33L541.29,89.93L544.63,99.36Z"/><path fill="#46474b" d="M544.87,99.28L541.56,89.84L542.66,89.46L545.84,98.94Z"/></g>
-<path d="M519.83,125.1L516.14,121.73" stroke="#828188"/>
-<text x="485.6" y="44.99" text-anchor="middle" class="tick">Nov</text>
-<rect x="337.31" y="283.01" width="21.85" height="2.99" rx="2" fill="#ff7445"/>
-
-</g>
-<path d="M522.04,127.13L447.52,58.95A166 166 0 0 1 517.5,13.52L549.44,109.34A65 65 0 0 0 522.04,127.13Z" class="sector" fill="transparent"/>
-<rect x="334.31" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Nov 1 – Nov 30, 2026</text>
-<text x="24" y="126" class="big">8</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Nov 25 (6)</text>
-<text x="570" y="174" class="center">2</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g>
-<g class="month" tabindex="0" role="group" aria-label="Dec 1, 2026 through Dec 19, 2026, 51 contributions">
-<g class="data">
-<g><path fill="url(#heat)" d="M546.09,98.86L539.33,78.48L540.59,78.08L547.07,98.54Z"/><path fill="url(#heat)" d="M547.31,98.47L540.9,77.98L542.17,77.59L548.3,98.16Z"/><path fill="url(#heat)" d="M548.54,98.09L542.48,77.5L543.75,77.13L549.53,97.81Z"/><path fill="url(#heat)" d="M549.78,97.74L544.07,77.04L545.35,76.7L550.78,97.47Z"/><path fill="url(#heat)" d="M551.02,97.41L545.66,76.62L546.95,76.3L552.02,97.16Z"/><path fill="#46474b" d="M552.27,97.1L549.94,87.37L551.08,87.11L553.28,96.86Z"/><path fill="url(#heat)" d="M553.53,96.81L547.06,67.65L548.46,67.35L554.53,96.59Z"/><path fill="url(#heat)" d="M554.79,96.54L546.71,57.01L548.26,56.71L555.8,96.34Z"/><path fill="url(#heat)" d="M556.05,96.29L550.57,66.93L551.98,66.68L557.06,96.11Z"/><path fill="#46474b" d="M557.32,96.07L555.65,86.21L556.8,86.02L558.33,95.9Z"/><path fill="url(#heat)" d="M558.59,95.86L552.53,55.98L554.09,55.75L559.61,95.71Z"/><path fill="url(#heat)" d="M559.86,95.68L557,74.4L558.31,74.24L560.88,95.55Z"/><path fill="#46474b" d="M561.14,95.52L559.97,85.59L561.13,85.46L562.16,95.41Z"/><path fill="url(#heat)" d="M562.42,95.38L556.99,41.23L558.75,41.07L563.44,95.28Z"/><path fill="url(#heat)" d="M563.7,95.26L560.36,55.06L561.93,54.94L564.73,95.18Z"/><path fill="url(#heat)" d="M564.98,95.17L563.57,73.74L564.89,73.67L566.01,95.1Z"/><path fill="url(#heat)" d="M566.27,95.09L565.21,73.65L566.53,73.59L567.3,95.05Z"/><path fill="#46474b" d="M567.55,95.04L567.23,85.04L568.4,85.01L568.58,95.01Z"/><path fill="url(#heat)" d="M568.84,95.01L568.51,73.54L569.83,73.53L569.87,95Z"/></g>
-<path d="M548.49,106.49L546.91,101.75" stroke="#828188"/>
-<text x="545.17" y="22" text-anchor="middle" class="tick">Dec</text>
-<rect x="365.15" y="266.91" width="21.85" height="19.09" rx="2" fill="#ff7445"/>
-<text x="376.07" y="311" text-anchor="middle" class="tick">Dec</text>
-</g>
-<path d="M549.44,109.34L517.5,13.52A166 166 0 0 1 570,5L570,106A65 65 0 0 0 549.44,109.34Z" class="sector" fill="transparent"/>
-<rect x="362.15" y="211" width="27.85" height="110" fill="transparent"/>
-<g class="readout">
-<text x="28" y="42" class="small">Dec 1 – Dec 19, 2026</text>
-<text x="24" y="126" class="big">51</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Dec 14 (15)</text>
-<text x="570" y="174" class="center">15</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
-</g></g>
-<g class="readout overview">
-<text x="28" y="42" class="small">Dec 14, 2025 – Dec 19, 2026</text>
-<text x="24" y="126" class="big">589</text>
-<text x="28" y="157" class="label">contributions</text>
-<text x="28" y="192" class="small">Best day · Jul 28 (23)</text>
-<text x="570" y="174" class="center">104</text>
-<text x="570" y="197" text-anchor="middle" class="small">active days</text>
-</g>
+<path d="M30 157C36.6 157 36.6 156.2 43.2 156.2C49.8 156.2 49.8 152.4 56.4 152.4C63 152.4 63 150.6 69.6 150.6C76.2 150.6 76.2 150.6 82.8 150.6C89.4 150.6 89.4 150.6 96 150.6C102.6 150.6 102.6 150.6 109.2 150.6C115.8 150.6 115.8 150.6 122.5 150.6C129.1 150.6 129.1 150.6 135.7 150.6C142.3 150.6 142.3 150.6 148.9 150.6C155.5 150.6 155.5 150.6 162.1 150.6C168.7 150.6 168.7 150.6 175.3 150.6C181.9 150.6 181.9 150.6 188.5 150.6C195.1 150.6 195.1 150.6 201.7 150.6C208.3 150.6 208.3 150.6 214.9 150.6C221.5 150.6 221.5 150.6 228.1 150.6C234.7 150.6 234.7 150.6 241.3 150.6C247.9 150.6 247.9 150.6 254.5 150.6C261.1 150.6 261.1 150.6 267.7 150.6C274.3 150.6 274.3 150.6 280.9 150.6C287.5 150.6 287.5 150.6 294.2 150.6C300.8 150.6 300.8 150.6 307.4 150.6C314 150.6 314 150 320.6 150C327.2 150 327.2 150 333.8 150C340.4 150 340.4 150 347 150C353.6 150 353.6 150 360.2 150C366.8 150 366.8 150 373.4 150C380 150 380 149.8 386.6 149.8C393.2 149.8 393.2 146.2 399.8 146.2C406.4 146.2 406.4 146.2 413 146.2C419.6 146.2 419.6 146 426.2 146C432.8 146 432.8 137.2 439.4 137.2C446 137.2 446 128.4 452.6 128.4C459.2 128.4 459.2 110.7 465.8 110.7C472.5 110.7 472.5 99.3 479.1 99.3C485.7 99.3 485.7 92.5 492.3 92.5C498.9 92.5 498.9 89.7 505.5 89.7C512.1 89.7 512.1 86.3 518.7 86.3C525.3 86.3 525.3 82.9 531.9 82.9C538.5 82.9 538.5 77.1 545.1 77.1C551.7 77.1 551.7 67 558.3 67C564.9 67 564.9 60.6 571.5 60.6C578.1 60.6 578.1 59.8 584.7 59.8C591.3 59.8 591.3 59.6 597.9 59.6C604.5 59.6 604.5 53.8 611.1 53.8C617.7 53.8 617.7 51 624.3 51C630.9 51 630.9 50.8 637.5 50.8C644.2 50.8 644.2 50.8 650.8 50.8C657.4 50.8 657.4 50.8 664 50.8C670.6 50.8 670.6 50.4 677.2 50.4C683.8 50.4 683.8 49.2 690.4 49.2C697 49.2 697 48.2 703.6 48.2C710.2 48.2 710.2 44 716.8 44C723.4 44 723.4 39 730 39V170H30Z" fill="url(#sky)"/>
+<path d="M30 157C36.6 157 36.6 156.2 43.2 156.2C49.8 156.2 49.8 152.4 56.4 152.4C63 152.4 63 150.6 69.6 150.6C76.2 150.6 76.2 150.6 82.8 150.6C89.4 150.6 89.4 150.6 96 150.6C102.6 150.6 102.6 150.6 109.2 150.6C115.8 150.6 115.8 150.6 122.5 150.6C129.1 150.6 129.1 150.6 135.7 150.6C142.3 150.6 142.3 150.6 148.9 150.6C155.5 150.6 155.5 150.6 162.1 150.6C168.7 150.6 168.7 150.6 175.3 150.6C181.9 150.6 181.9 150.6 188.5 150.6C195.1 150.6 195.1 150.6 201.7 150.6C208.3 150.6 208.3 150.6 214.9 150.6C221.5 150.6 221.5 150.6 228.1 150.6C234.7 150.6 234.7 150.6 241.3 150.6C247.9 150.6 247.9 150.6 254.5 150.6C261.1 150.6 261.1 150.6 267.7 150.6C274.3 150.6 274.3 150.6 280.9 150.6C287.5 150.6 287.5 150.6 294.2 150.6C300.8 150.6 300.8 150.6 307.4 150.6C314 150.6 314 150 320.6 150C327.2 150 327.2 150 333.8 150C340.4 150 340.4 150 347 150C353.6 150 353.6 150 360.2 150C366.8 150 366.8 150 373.4 150C380 150 380 149.8 386.6 149.8C393.2 149.8 393.2 146.2 399.8 146.2C406.4 146.2 406.4 146.2 413 146.2C419.6 146.2 419.6 146 426.2 146C432.8 146 432.8 137.2 439.4 137.2C446 137.2 446 128.4 452.6 128.4C459.2 128.4 459.2 110.7 465.8 110.7C472.5 110.7 472.5 99.3 479.1 99.3C485.7 99.3 485.7 92.5 492.3 92.5C498.9 92.5 498.9 89.7 505.5 89.7C512.1 89.7 512.1 86.3 518.7 86.3C525.3 86.3 525.3 82.9 531.9 82.9C538.5 82.9 538.5 77.1 545.1 77.1C551.7 77.1 551.7 67 558.3 67C564.9 67 564.9 60.6 571.5 60.6C578.1 60.6 578.1 59.8 584.7 59.8C591.3 59.8 591.3 59.6 597.9 59.6C604.5 59.6 604.5 53.8 611.1 53.8C617.7 53.8 617.7 51 624.3 51C630.9 51 630.9 50.8 637.5 50.8C644.2 50.8 644.2 50.8 650.8 50.8C657.4 50.8 657.4 50.8 664 50.8C670.6 50.8 670.6 50.4 677.2 50.4C683.8 50.4 683.8 49.2 690.4 49.2C697 49.2 697 48.2 703.6 48.2C710.2 48.2 710.2 44 716.8 44C723.4 44 723.4 39 730 39V170H30Z" fill="url(#grain)" opacity=".6"/>
+<path d="M30 157C36.6 157 36.6 156.2 43.2 156.2C49.8 156.2 49.8 152.4 56.4 152.4C63 152.4 63 150.6 69.6 150.6C76.2 150.6 76.2 150.6 82.8 150.6C89.4 150.6 89.4 150.6 96 150.6C102.6 150.6 102.6 150.6 109.2 150.6C115.8 150.6 115.8 150.6 122.5 150.6C129.1 150.6 129.1 150.6 135.7 150.6C142.3 150.6 142.3 150.6 148.9 150.6C155.5 150.6 155.5 150.6 162.1 150.6C168.7 150.6 168.7 150.6 175.3 150.6C181.9 150.6 181.9 150.6 188.5 150.6C195.1 150.6 195.1 150.6 201.7 150.6C208.3 150.6 208.3 150.6 214.9 150.6C221.5 150.6 221.5 150.6 228.1 150.6C234.7 150.6 234.7 150.6 241.3 150.6C247.9 150.6 247.9 150.6 254.5 150.6C261.1 150.6 261.1 150.6 267.7 150.6C274.3 150.6 274.3 150.6 280.9 150.6C287.5 150.6 287.5 150.6 294.2 150.6C300.8 150.6 300.8 150.6 307.4 150.6C314 150.6 314 150 320.6 150C327.2 150 327.2 150 333.8 150C340.4 150 340.4 150 347 150C353.6 150 353.6 150 360.2 150C366.8 150 366.8 150 373.4 150C380 150 380 149.8 386.6 149.8C393.2 149.8 393.2 146.2 399.8 146.2C406.4 146.2 406.4 146.2 413 146.2C419.6 146.2 419.6 146 426.2 146C432.8 146 432.8 137.2 439.4 137.2C446 137.2 446 128.4 452.6 128.4C459.2 128.4 459.2 110.7 465.8 110.7C472.5 110.7 472.5 99.3 479.1 99.3C485.7 99.3 485.7 92.5 492.3 92.5C498.9 92.5 498.9 89.7 505.5 89.7C512.1 89.7 512.1 86.3 518.7 86.3C525.3 86.3 525.3 82.9 531.9 82.9C538.5 82.9 538.5 77.1 545.1 77.1C551.7 77.1 551.7 67 558.3 67C564.9 67 564.9 60.6 571.5 60.6C578.1 60.6 578.1 59.8 584.7 59.8C591.3 59.8 591.3 59.6 597.9 59.6C604.5 59.6 604.5 53.8 611.1 53.8C617.7 53.8 617.7 51 624.3 51C630.9 51 630.9 50.8 637.5 50.8C644.2 50.8 644.2 50.8 650.8 50.8C657.4 50.8 657.4 50.8 664 50.8C670.6 50.8 670.6 50.4 677.2 50.4C683.8 50.4 683.8 49.2 690.4 49.2C697 49.2 697 48.2 703.6 48.2C710.2 48.2 710.2 44 716.8 44C723.4 44 723.4 39 730 39" stroke="url(#ink)" fill="none" stroke-width="3" class="trace" pathLength="1"/>
+<circle cx="730" cy="39" r="12" fill="#bab5ff" opacity=".22"/>
+<circle cx="730" cy="39" r="5" fill="#fff"/>
+<text x="26" y="74" class="big">589</text>
+<text x="30" y="105" class="label">contributions in the past year</text>
+<g stroke-width="6.3" stroke-linecap="round"><path d="M36.6 202v-3.3" stroke="#a5aeff"/>
+<path d="M49.8 202v-8.3" stroke="#a5aeff"/>
+<path d="M63 202v-5" stroke="#a5aeff"/>
+<path d="M76.2 202v-2" stroke="#414552"/>
+<path d="M89.4 202v-2" stroke="#414552"/>
+<path d="M102.6 202v-2" stroke="#414552"/>
+<path d="M115.8 202v-2" stroke="#414552"/>
+<path d="M129.1 202v-2" stroke="#414552"/>
+<path d="M142.3 202v-2" stroke="#414552"/>
+<path d="M155.5 202v-2" stroke="#414552"/>
+<path d="M168.7 202v-2" stroke="#414552"/>
+<path d="M181.9 202v-2" stroke="#414552"/>
+<path d="M195.1 202v-2" stroke="#414552"/>
+<path d="M208.3 202v-2" stroke="#414552"/>
+<path d="M221.5 202v-2" stroke="#414552"/>
+<path d="M234.7 202v-2" stroke="#414552"/>
+<path d="M247.9 202v-2" stroke="#414552"/>
+<path d="M261.1 202v-2" stroke="#414552"/>
+<path d="M274.3 202v-2" stroke="#414552"/>
+<path d="M287.5 202v-2" stroke="#414552"/>
+<path d="M300.8 202v-2" stroke="#414552"/>
+<path d="M314 202v-3" stroke="#a5aeff"/>
+<path d="M327.2 202v-2" stroke="#414552"/>
+<path d="M340.4 202v-2" stroke="#414552"/>
+<path d="M353.6 202v-2" stroke="#414552"/>
+<path d="M366.8 202v-2" stroke="#414552"/>
+<path d="M380 202v-2.3" stroke="#a5aeff"/>
+<path d="M393.2 202v-7.9" stroke="#a5aeff"/>
+<path d="M406.4 202v-2" stroke="#414552"/>
+<path d="M419.6 202v-2.3" stroke="#a5aeff"/>
+<path d="M432.8 202v-16.5" stroke="#a5aeff"/>
+<path d="M446 202v-16.5" stroke="#a5aeff"/>
+<path d="M459.2 202v-31" stroke="#a5aeff"/>
+<path d="M472.5 202v-20.8" stroke="#a5aeff"/>
+<path d="M485.7 202v-13.2" stroke="#a5aeff"/>
+<path d="M498.9 202v-6.6" stroke="#a5aeff"/>
+<path d="M512.1 202v-7.6" stroke="#a5aeff"/>
+<path d="M525.3 202v-7.6" stroke="#a5aeff"/>
+<path d="M538.5 202v-11.6" stroke="#a5aeff"/>
+<path d="M551.7 202v-18.5" stroke="#a5aeff"/>
+<path d="M564.9 202v-12.5" stroke="#a5aeff"/>
+<path d="M578.1 202v-3.3" stroke="#a5aeff"/>
+<path d="M591.3 202v-2.3" stroke="#a5aeff"/>
+<path d="M604.5 202v-11.6" stroke="#a5aeff"/>
+<path d="M617.7 202v-6.6" stroke="#a5aeff"/>
+<path d="M630.9 202v-2.3" stroke="#a5aeff"/>
+<path d="M644.2 202v-2" stroke="#414552"/>
+<path d="M657.4 202v-2" stroke="#414552"/>
+<path d="M670.6 202v-2.7" stroke="#a5aeff"/>
+<path d="M683.8 202v-4" stroke="#a5aeff"/>
+<path d="M697 202v-3.6" stroke="#a5aeff"/>
+<path d="M710.2 202v-8.9" stroke="#a5aeff"/>
+<path d="M723.4 202v-10.2" stroke="#a5aeff"/></g>
+<text x="30" y="234" text-anchor="start">Dec 2025</text>
+<text x="205" y="234" text-anchor="middle">Mar 2026</text>
+<text x="380" y="234" text-anchor="middle">Jun 2026</text>
+<text x="555" y="234" text-anchor="middle">Sep 2026</text>
+<text x="730" y="234" text-anchor="end">Dec 2026</text>
 </svg>

@@ -30,16 +30,6 @@ query($login: String!) {
         }
       }
     }
-    repositories(first: 100, ownerAffiliations: [OWNER], isFork: false, privacy: PUBLIC) {
-      nodes {
-        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
-          edges {
-            size
-            node { name color }
-          }
-        }
-      }
-    }
   }
 }`;
 

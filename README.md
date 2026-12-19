@@ -1,6 +1,13 @@
-<a href="https://raw.githubusercontent.com/wolfie2007/wolfie2007/main/stats.svg"><img width="100%" src="./stats.svg" alt="GitHub contributions by day and month. Open the chart to explore individual months."></a>
+<details>
+<summary><a><img width="92%" align="middle" src="./stats.svg" alt="Contributions over the last year with weekly counts. Expand for the last 30 days."></a><br>Explore the last 30 days</summary>
 
-[Explore by month ↗](https://raw.githubusercontent.com/wolfie2007/wolfie2007/main/stats.svg) · Hover, tap or use Tab in the expanded chart.
+<details>
+<summary><a><img width="92%" align="middle" src="./month.svg" alt="Daily contributions for the last 30 days. Expand for the latest week."></a><br>See the last 7 days</summary>
+
+<a><img width="92%" src="./week.svg" alt="Daily totals for the latest week"></a>
+
+</details>
+</details>
 
 # Hey, I’m Waqas.
 

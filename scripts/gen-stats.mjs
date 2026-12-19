@@ -1,104 +1,90 @@
-const fmt = options => new Intl.DateTimeFormat("en-US", { ...options, timeZone: "UTC" });
-const month = fmt({ month: "short" });
-const date = fmt({ month: "short", day: "numeric" });
-const full = fmt({ month: "short", day: "numeric", year: "numeric" });
-const sum = days => days.reduce((n, day) => n + day.count, 0);
-const round = n => +n.toFixed(2);
+const format = options => new Intl.DateTimeFormat("en-US", { ...options, timeZone: "UTC" });
+const day = format({ month: "short", day: "numeric" });
+const month = format({ month: "short", year: "numeric" });
+const weekday = format({ weekday: "short" });
+const sum = days => days.reduce((n,d) => n + d.contributionCount, 0);
+const round = n => Math.round(n * 10) / 10;
 
-export function renderStats(calendar) {
-  const days = calendar.weeks.flatMap(w => w.contributionDays)
-    .map(({date, contributionCount}, i) => ({ time: new Date(date), count: contributionCount, i }));
-  if (!days.length) throw new Error("Missing GitHub contribution calendar");
-
-  const groups = [];
-  for (const day of days) {
-    if (!groups.length || day.time.getUTCDate() === 1) groups.push([]);
-    groups.at(-1).push(day);
-  }
-  const maxDay = Math.max(1, ...days.map(d => d.count));
-  const maxMonth = Math.max(1, ...groups.map(sum));
-  const step = 362 / groups.length;
-  const point = (i,r) => {
-    const angle = 2 * Math.PI * i / days.length;
-    return [round(570 + r * Math.sin(angle)), round(171 - r * Math.cos(angle))];
-  };
-  const ray = (i,a,b) => "M" + point(i,a) + "L" + point(i,b);
-  const readout = (slice, overview=false) => {
-    const first = slice[0].time, last = slice.at(-1).time;
-    const range = (first.getUTCFullYear() === last.getUTCFullYear() ? date : full).format(first)
-      + " – " + full.format(last);
-    const best = slice.reduce((a,b) => a.count >= b.count ? a : b);
-    const total = sum(slice);
-    const active = slice.filter(d => d.count > 0).length;
-    return `<g class="readout${overview ? ' overview' : ''}">
-<text x="28" y="42" class="small">${range}</text>
-<text x="24" y="126" class="big">${total.toLocaleString("en-US")}</text>
-<text x="28" y="157" class="label">contribution${total===1?'':'s'}</text>
-<text x="28" y="192" class="small">${best.count ? 'Best day · '+date.format(best.time)+' ('+best.count+')' : 'No activity'}</text>
-<text x="570" y="174" class="center">${active}</text>
-<text x="570" y="197" text-anchor="middle" class="small">active day${active===1?'':'s'}</text>
-</g>`;
-  };
-
-  const controls = groups.map((slice,j) => {
-    const start = slice[0].i, end = start + slice.length;
-    const name = month.format(slice[0].time);
-    const x = round(28 + j * step);
-    const h = round(64 * sum(slice) / maxMonth);
-    const bars = slice.map(({i,count}) => {
-      const size = Math.sqrt(count / maxDay);
-      const r = 86 + size * 55;
-      const color = count ? "url(#heat)" : "#46474b";
-      return `<path fill="${color}" d="M${point(i+.1,76)}L${point(i+.1,r)}L${point(i+.9,r)}L${point(i+.9,76)}Z"/>`;
-    }).join("");
-    // A transparent annulus sector extends each day's narrow stroke into a touch target.
-    const arc = slice.length > days.length / 2 ? 1 : 0;
-    const sector = `M${point(start,65)}L${point(start,166)}A166 166 0 ${arc} 1 ${point(end,166)}L${point(end,65)}A65 65 0 ${arc} 0 ${point(start,65)}Z`;
-    const [tx,ty] = point((start+end)/2,155);
-    const printLabel = slice.length / days.length > .055 || (j===groups.length-1 && groups[0][0].time.getUTCMonth()===slice[0].time.getUTCMonth());
-    return `<g class="month" tabindex="0" role="group" aria-label="${full.format(slice[0].time)} through ${full.format(slice.at(-1).time)}, ${sum(slice)} contributions">
-<g class="data">
-<g>${bars}</g>
-<path d="${ray(start,68,73)}" stroke="#828188"/>
-${printLabel ? `<text x="${tx}" y="${round(ty+4)}" text-anchor="middle" class="tick">${name}</text>` : ""}
-<rect x="${round(x+3)}" y="${round(286-h)}" width="${round(step-6)}" height="${Math.max(h,2)}" rx="2" fill="${h?'#ff7445':'#525257'}"/>
-${j%3===0 || (j===groups.length-1 && j%3>1) ? `<text x="${round(x+step/2)}" y="311" text-anchor="middle" class="tick">${name}</text>` : ""}
-</g>
-<path d="${sector}" class="sector" fill="transparent"/>
-<rect x="${x}" y="211" width="${round(step)}" height="110" fill="transparent"/>
-${readout(slice)}
-</g>`;
-  });
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 342" aria-labelledby="title desc">
-<title id="title">${sum(days)} GitHub contributions</title>
-<desc id="desc">Each spoke is one day, clockwise from the top. Bars show monthly totals. Hover, tap or tab through months to inspect them.</desc>
+function frame(height, title, body) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 ${height}" role="img">
+<title>${title}</title>
 <style>
-text{font-family:Arial,sans-serif;fill:#f6f4ed;pointer-events:none}
-.big{font-size:90px;font-weight:600;letter-spacing:-5px}
-.label{font-size:23px;letter-spacing:-.6px}
-.small{font-size:17px;fill:#b8b8bb}
-.center{font-size:43px;letter-spacing:-2px;text-anchor:middle}
-.tick{font-size:14px;fill:#b8b8bb}
-.month{cursor:pointer;outline:none}
-.month:is(:hover,:focus) .sector{fill:#ff8a5415}
-.month:is(:hover,:focus) .tick{fill:white}
-.month:focus-visible .sector{stroke:#ffbd78}
-.month .readout{display:none}
-.months:has(.month:is(:hover,:focus)) .data{opacity:.24}
-.months:has(.month:is(:hover,:focus)) + .overview{display:none}
-.months .month:hover .data,.months:not(:has(.month:hover)) .month:focus .data{opacity:1}
-.month:hover .readout,.months:not(:has(.month:hover)) .month:focus .readout{display:inline}
-.month:is(:focus,:hover) .data rect{fill:#ffbd78;stroke:#fff1db}
-@media(prefers-reduced-motion:no-preference){.data{transition:opacity .16s}}
+text{font:17px Arial,sans-serif;fill:#a7afbf}
+.big{font-size:62px;font-weight:600;letter-spacing:-3px;fill:#fafafa}
+.label{font-size:20px;fill:#eef0f6}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:draw 1.5s ease-out}
+@keyframes draw{from{stroke-dasharray:0 1}to{stroke-dasharray:1 1}}
+}
 </style>
+<rect width="760" height="${height}" rx="18" fill="#101218"/>
+${body}
+</svg>\n`;
+}
+
+// The line accumulates contributions. The bars show each week's additions.
+export function renderStats({weeks}) {
+  const totals = weeks.map(w => sum(w.contributionDays));
+  const total = totals.reduce((n,v) => n+v,0);
+  const max = Math.max(1, ...totals);
+  const step = 700 / totals.length;
+  let line = "M30 157", running = 0, y = 157;
+  const bars = [], labels = [];
+  for (const [i,n] of totals.entries()) {
+    running += n;
+    const next = round(157 - 118 * running / (total || 1));
+    const cx = round(30 + (i+.5)*step);
+    // Horizontal tangents preserve quiet weeks and avoid false peaks.
+    line += `C${cx} ${y} ${cx} ${next} ${round(30+(i+1)*step)} ${next}`;
+    y = next;
+    const height = round(2 + 29*n/max);
+    bars.push(`<path d="M${cx} 202v-${height}" stroke="${n?'#a5aeff':'#414552'}"/>`);
+  }
+  for (let i=0; i<=4; i++) {
+    const w = weeks[Math.round((weeks.length-1)*i/4)];
+    const date = new Date(w.contributionDays[0].date);
+    labels.push(`<text x="${30+175*i}" y="234" text-anchor="${i===0?'start':i===4?'end':'middle'}">${month.format(date)}</text>`);
+  }
+  return frame(254, `${total} contributions in the past year. Running total above weekly counts.`, `
 <defs>
-<radialGradient id="heat" gradientUnits="userSpaceOnUse" cx="570" cy="171" r="141">
-<stop offset=".53" stop-color="#f64620"/><stop offset=".78" stop-color="#ff9845"/><stop offset="1" stop-color="#ffe2a1"/>
-</radialGradient>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#9c91ff" stop-opacity=".85"/><stop offset=".47" stop-color="#5d54ff" stop-opacity=".53"/><stop offset="1" stop-color="#3744fc" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="ink">
+<stop stop-color="#666fb6"/><stop offset=".6" stop-color="#c7c3ff"/><stop offset="1" stop-color="#fff"/>
+</linearGradient>
+<pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r=".75" fill="#101218"/>
+</pattern>
 </defs>
-<rect width="748" height="342" rx="20" fill="#101113"/>
-<circle cx="570" cy="171" r="66" stroke="#333438" fill="none"/>
-<g class="months">${controls.join("\n")}</g>
-${readout(days,true)}
-</svg>`;
+<path d="${line}V170H30Z" fill="url(#sky)"/>
+<path d="${line}V170H30Z" fill="url(#grain)" opacity=".6"/>
+<path d="${line}" stroke="url(#ink)" fill="none" stroke-width="3" class="trace" pathLength="1"/>
+<circle cx="730" cy="${y}" r="12" fill="#bab5ff" opacity=".22"/>
+<circle cx="730" cy="${y}" r="5" fill="#fff"/>
+<text x="26" y="74" class="big">${total.toLocaleString("en-US")}</text>
+<text x="30" y="105" class="label">contributions in the past year</text>
+<g stroke-width="${round(step*.48)}" stroke-linecap="round">${bars.join("\n")}</g>
+${labels.join("\n")}`);
+}
+
+export function renderDays({weeks}, count) {
+  const days = weeks.flatMap(w => w.contributionDays).slice(-count);
+  const total = sum(days);
+  const peak = Math.max(1,...days.map(d=>d.contributionCount));
+  const step = 704 / days.length;
+  const range = [days[0], days.at(-1)].map(d => day.format(new Date(d.date))).join(" – ");
+  const bars = days.map(({date,contributionCount:n},i) => {
+    const x = round(28 + (i+.5)*step);
+    const h = round(84*n/peak);
+    const width = Math.min(42,round(step*.58));
+    const label = count===7 ? weekday.format(new Date(date)) : day.format(new Date(date));
+    return `<rect x="${round(x-width/2)}" y="${169-h}" width="${width}" height="${h+3}" rx="3" fill="${n===peak?'#fafafa':n?'#a5aeff':'#464958'}"/>
+${count===7 || n ? `<text x="${x}" y="${159-h}" text-anchor="middle">${n}</text>` : ""}
+${count===7 || [1,8,15,22,28].includes(i) ? `<text x="${x}" y="200" text-anchor="middle">${label}</text>` : ""}`;
+  });
+  return frame(218, `${range} · ${total} contributions`, `
+<text x="28" y="39" class="label">${total} contribution${total===1?'':'s'}</text>
+<text x="732" y="39" text-anchor="end">${range}</text>
+${bars.join("\n")}`);
 }
