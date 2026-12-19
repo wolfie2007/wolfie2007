@@ -1,10 +1,10 @@
 <details>
-<summary><a><img width="92%" align="middle" src="./stats.svg" alt="Contributions over the last year with weekly counts. Expand for the last 30 days."></a><br>Explore the last 30 days</summary>
+<summary><picture><img width="92%" align="middle" src="./stats.svg" alt="Contributions over the last year with weekly counts. Expand for the last 30 days."></picture><br>Explore the last 30 days</summary>
 
 <details>
-<summary><a><img width="92%" align="middle" src="./month.svg" alt="Daily contributions for the last 30 days. Expand for the latest week."></a><br>See the last 7 days</summary>
+<summary><picture><img width="92%" align="middle" src="./month.svg" alt="Daily contributions for the last 30 days. Expand for the latest week."></picture><br>See the last 7 days</summary>
 
-<a><img width="92%" src="./week.svg" alt="Daily totals for the latest week"></a>
+<picture><img width="92%" src="./week.svg" alt="Daily totals for the latest week"></picture>
 
 </details>
 </details>
