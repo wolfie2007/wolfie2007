@@ -1,39 +1,30 @@
-<div align="center">
+<img width="100%" src="./stats.svg" alt="GitHub contributions over the last year. The ridges build from Sunday in front to the weekly total at the back.">
 
-[![Contributions in the last year](https://github.com/wolfie2007/wolfie2007/raw/main/stats.svg)](/wolfie2007/wolfie2007/blob/main/stats.svg)
+# Hey, I’m Waqas.
 
-[waqasameer.vercel.app](https://waqasameer.vercel.app) · [linkedin](https://www.linkedin.com/in/waqas-ameer-024258374) · [instagram](https://www.instagram.com/waqas__2007/) · [email](mailto:waqasameer654@gmail.com)
+I’m a design engineer studying computer science at Air University. I like having a hand in everything from how a product looks to what happens after you click.
 
-</div>
+I founded [Flake Labs](https://github.com/flakelabs) and [SiteMind](https://sitemind.tech). I also publish open-source React components. My work has been featured on [21st.dev](https://21st.dev/community/wolfie2007) and my components have had **25k+ views**.
 
+[waqasameer.cv](https://waqasameer.cv) · [Résumé](https://waqasameer.cv/resume.pdf) · [Email](mailto:waqasameer654@gmail.com) · [X](https://x.com/wolfie2007) · [LinkedIn](https://www.linkedin.com/in/waqas-ameer-024258374/)
 
-[![about](https://github.com/wolfie2007/wolfie2007/raw/main/hd-about.svg)](/wolfie2007/wolfie2007/blob/main/hd-about.svg)
-> BSCS @ Air University Islamabad · Building AI products one commit at a time.
+### What I’m working on
 
-- Founder & Lead Software Engineer at **SiteMind** — AI chatbots that learn from websites, documentation, and files
-- Exploring RAG, LLMs, AI agents, and scalable SaaS architecture
-- Building full-stack products with modern TypeScript
-- BS Computer Science student at Air University
+At **[Flake Labs](https://github.com/flakelabs)**, we take apart interfaces we like and turn what we learn into interactive lessons. Lately I’ve been exploring how to make light and reflections feel convincing on a screen.
 
-[![stack](https://github.com/wolfie2007/wolfie2007/raw/main/hd-stack.svg)](/wolfie2007/wolfie2007/blob/main/hd-stack.svg)
+At **[SiteMind](https://sitemind.tech)**, I designed the brand, built the app, and now lead a team of four across Pakistan and the US. Our AI support agent starts answering in under 600 ms and points you to the exact passage it used.
 
-`typescript` `javascript` `c++` `java` `sql` · `next.js` `react` `tailwind` `framer-motion` · `node.js` `express` `postgres` `prisma` `redis` `bullmq` · `gemini api` `pgvector` `docker` `github actions` `vercel` · `git` `vs code` `linux` `postman`
+### More of my work
 
-[![projects](https://github.com/wolfie2007/wolfie2007/raw/main/hd-projects.svg)](/wolfie2007/wolfie2007/blob/main/hd-projects.svg)
+- **[Mindy](https://github.com/wolfie2007/mindy)** is a little SVG mascot for React. You can [play with its eight moods](https://mindymascot.vercel.app) and tune how its eyes follow you.
+- **[Along.js](https://github.com/flakelabs/alongjs)** shortens animations when you repeat an action and brings them back after a pause.
+- **The Listener** is a survival horror game we’re building in Unreal Engine. Even answering a call for help can give away your location.
 
-**SiteMind** *(private — coming soon)* · `next.js, typescript, express, postgresql, prisma, redis, bullmq, gemini api, pgvector, docker`
-AI-powered customer support chatbot platform. Crawls websites, indexes content with RAG, and ships embeddable AI assistants with real-time streaming responses.
+<details>
+<summary>GitHub activity</summary>
 
-**[CodeDuel](https://github.com/wolfie2007/CodeDuel)** · `next.js, socket.io, express, judge0, typescript`
-Real-time 1v1 coding platform — multiplayer rooms, live code execution, Monaco Editor integration, and AI-generated programming challenges.
+![Current and longest streaks](./streak.svg)
+![Languages by bytes](./langs.svg)
+![One character per day](./year.svg)
 
-**[ENCRYPTO](https://github.com/wolfie2007/ENCRYPTO)** · `electron, javascript, aes`
-Desktop file encryption application built with Electron using AES encryption for secure local file protection.
-
-[![stats](https://github.com/wolfie2007/wolfie2007/raw/main/hd-stats.svg)](/wolfie2007/wolfie2007/blob/main/hd-stats.svg)
-
-[![Current and longest streak](https://github.com/wolfie2007/wolfie2007/raw/main/streak.svg)](/wolfie2007/wolfie2007/blob/main/streak.svg)
-[![Top languages by bytes](https://github.com/wolfie2007/wolfie2007/raw/main/langs.svg)](/wolfie2007/wolfie2007/blob/main/langs.svg)
-[![The last year, one character per day](https://github.com/wolfie2007/wolfie2007/raw/main/year.svg)](/wolfie2007/wolfie2007/blob/main/year.svg)
-
-
+</details>

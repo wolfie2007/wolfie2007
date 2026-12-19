@@ -1,70 +1,87 @@
-import { fontFaceStyle, esc } from "./lib/svg.mjs";
+import { fontFaceStyle } from "./lib/svg.mjs";
 
-export function renderStats(total, activeDays, bestWeek, weeklyTotals) {
-  const width = 620;
-  const height = 140;
-  const totalStr = total.toLocaleString("en-US");
+const month = new Intl.DateTimeFormat("en-US", {month:"short", timeZone:"UTC"});
+const monthYear = new Intl.DateTimeFormat("en-US", {month:"short", year:"numeric", timeZone:"UTC"});
+const round = n => Number(n.toFixed(1));
 
-  // Generate path points for the sparkline
-  const maxW = weeklyTotals.length - 1;
-  const graphH = 40;
-  const graphBaseY = 135;
-  const points = weeklyTotals.map((val, i) => {
-    const x = (i / maxW) * width;
-    const y = graphBaseY - (val / bestWeek) * graphH;
-    return `${x.toFixed(1)},${y.toFixed(1)}`;
+// Each column runs from Sunday at the front to Saturday at the back.
+// The far edge is the weekly total. Intermediate contours interpolate
+// between the actual end-of-day totals without overshooting them.
+export function renderStats({ totalContributions, weeks }) {
+  const columns = weeks.map(({ contributionDays }) => {
+    const days = Array(7).fill(0);
+    for (const day of contributionDays) {
+      days[new Date(day.date).getUTCDay()] = day.contributionCount;
+    }
+    return days.map((_, i) => days.slice(0, i + 1).reduce((a,b) => a+b, 0));
   });
+  const active = weeks.flatMap(w => w.contributionDays).filter(d => d.contributionCount > 0).length;
+  const totals = columns.map(c => c[6]);
+  const peak = Math.max(0, ...totals);
+  const best = totals.indexOf(peak);
+  const step = 630 / Math.max(1, columns.length - 1);
+  const x = (i, depth) => round(26 + i * step + depth * 11);
+  const y = (count, depth) => round(246 - depth * 9 - 133 * count / (peak || 1));
+  const layers = [];
+  for (let row = 24; row >= 0 && columns.length; row--) {
+    const depth = row / 4;
+    const d = Math.floor(depth);
+    const values = columns.map(c => c[d] + (depth-d) * (c[Math.ceil(depth)] - c[d]));
+    const points = values.map((v,i) => [x(i,depth), y(v,depth)]);
+    let line = "M" + points[0];
+    for (let i=1; i<points.length; i++) {
+      const [a,b] = points[i-1], [u,v] = points[i];
+      const mid = round((a+u)/2);
+      line += `C${mid} ${b} ${mid} ${v} ${u} ${v}`;
+    }
+    const floor = y(0,depth);
+    layers.push(`<path d="${line}V${floor}H${points[0][0]}Z" fill="url(#rock)"/>
+<path d="${line}" fill="none" stroke="url(#height)" stroke-width="${row===24?2.2:row%4===0?1.45:.8}" opacity="${row%4===0?1:.56}"/>`);
+  }
 
-  const polylineStr = points.join(" ");
-  // Close the polygon for the fill
-  const polygonStr = `0,${height} ${polylineStr} ${width},${height}`;
-
-  // Delay for animations
-  const lastX = width;
-  const lastY = graphBaseY - (weeklyTotals[weeklyTotals.length - 1] / bestWeek) * graphH;
-
-  return `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
+  const ticks = [];
+  for (let i=0; i<columns.length; i++) {
+    const major = i%13===0 || i===columns.length-1;
+    ticks.push(`<path d="M${x(i,0)} 252v${major?6:3}" stroke="${major?'#bbc7e5':'#42516d'}"/>`);
+    if (major && (i===columns.length-1 || columns.length-1-i>4)) {
+      const day = weeks[i].contributionDays[0];
+      ticks.push(`<text x="${x(i,0)}" y="280" text-anchor="${i===0?'start':'middle'}">${(i===0 || i===columns.length-1 ? monthYear : month).format(new Date(day.date))}</text>`);
+    }
+  }
+  const total = totalContributions.toLocaleString("en-US");
+  // Reserve extra space if a peak would run into the heading.
+  const px = x(best,6);
+  const crowded = totals.some((n,i) => x(i,6)<355 && y(n,6)<152);
+  const offset = crowded || (peak && px < 465) ? 120 : 0;
+  const peakDate = best < 0 ? "" : new Date(weeks[best].contributionDays[0].date)
+    .toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
+  return `<svg viewBox="0 0 748 ${298+offset}" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">${total} contributions over the past year on ${active} days</title>
+<desc id="desc">Each ridge adds one day of activity, from Sunday in front to the full week at the back. Peak week: ${peak}.</desc>
 <style>
 ${fontFaceStyle()}
-text { font-family: 'JBM', monospace; }
-.num { font-size: 40px; font-weight: bold; fill: #1f2328; }
-.sub { font-size: 13px; fill: #656d76; }
-.stat-num { font-size: 18px; font-weight: bold; fill: #1f2328; text-anchor: end; }
-.stat-lbl { font-size: 11px; fill: #656d76; text-anchor: end; }
-.cursor { fill: #3fb950; }
-.line { fill: none; stroke: #1f2328; stroke-width: 1.5; }
-.fill { fill: #f6f8fa; }
-.dot { fill: #1f2328; }
-@media (prefers-color-scheme: dark) {
-  .num { fill: #e6edf3; }
-  .stat-num { fill: #e6edf3; }
-  .sub { fill: #8b949e; }
-  .stat-lbl { fill: #8b949e; }
-  .line { stroke: #c9d1d9; }
-  .fill { fill: #21262d; }
-  .dot { fill: #c9d1d9; }
-}
+text{font:17px JBM,monospace;fill:#afbad1}
+.white{fill:#f7f8ff}
 </style>
-<text x="0" y="46" class="num">${esc(totalStr)}</text>
-<text x="2" y="70" class="sub">contributions in the last year</text>
-
-<text x="${width - 4}" y="20" class="stat-num">${activeDays}</text>
-<text x="${width - 4}" y="36" class="stat-lbl">active days</text>
-<text x="${width - 4}" y="60" class="stat-num">${bestWeek}</text>
-<text x="${width - 4}" y="76" class="stat-lbl">best week</text>
-
-<clipPath id="reveal">
-  <rect x="0" y="80" width="0" height="60">
-    <animate attributeName="width" from="0" to="${width}" dur="1s" fill="freeze" />
-  </rect>
-</clipPath>
-
-<g clip-path="url(#reveal)">
-  <polygon points="${polygonStr}" class="fill" />
-  <polyline points="${polylineStr}" class="line" />
+<defs>
+<linearGradient id="rock" gradientUnits="userSpaceOnUse" x2="0" y1="59" y2="246">
+<stop stop-color="#ba593a"/><stop offset=".27" stop-color="#713352"/><stop offset=".58" stop-color="#263274"/><stop offset="1" stop-color="#0a1121"/>
+</linearGradient>
+<linearGradient id="height" gradientUnits="userSpaceOnUse" x2="0" y1="59" y2="246">
+<stop stop-color="#fff3bd"/><stop offset=".18" stop-color="#ff9460"/><stop offset=".36" stop-color="#ff95b0"/><stop offset=".57" stop-color="#aaa2ff"/><stop offset=".78" stop-color="#669aff"/><stop offset="1" stop-color="#335187"/>
+</linearGradient>
+</defs>
+<rect width="748" height="${298+offset}" rx="17" fill="#090e19"/>
+<text x="25" y="73" class="white" style="font-size:58px;font-weight:bold;letter-spacing:-3px">${total}</text>
+<text x="28" y="105" class="white" style="font-size:19px">contributions this past year</text>
+<text x="28" y="134">${active} active days</text>
+<g transform="translate(0 ${offset})">
+${layers.join("\n")}
+${ticks.join("\n")}
+${peak ? `<path d="M${px} 59V34H${px>=465?px-15:px+15}" fill="none" stroke="#ffa67a"/>
+<circle cx="${px}" cy="59" r="8" fill="#ff9866" opacity=".23"/>
+<circle cx="${px}" cy="59" r="3.6" fill="#fff4c8"/>
+<text x="${px>=465?px-23:px+23}" y="39" text-anchor="${px>=465?'end':'start'}" style="fill:#ffc29b">Peak ${peak} · week of ${peakDate}</text>` : ""}
 </g>
-<circle cx="${lastX}" cy="${lastY}" r="2.5" class="dot">
-  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.99;1" dur="1s" fill="freeze" />
-</circle>
 </svg>`;
 }
