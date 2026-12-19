@@ -1,4 +1,6 @@
-<img width="100%" src="./stats.svg" alt="GitHub contributions over the last year. The ridges build from Sunday in front to the weekly total at the back.">
+<a href="https://raw.githubusercontent.com/wolfie2007/wolfie2007/main/stats.svg"><img width="100%" src="./stats.svg" alt="GitHub contributions by day and month. Open the chart to explore individual months."></a>
+
+[Explore by month ↗](https://raw.githubusercontent.com/wolfie2007/wolfie2007/main/stats.svg) · Hover, tap or use Tab in the expanded chart.
 
 # Hey, I’m Waqas.
 
@@ -19,12 +21,3 @@ At **[SiteMind](https://sitemind.tech)**, I designed the brand, built the app, a
 - **[Mindy](https://github.com/wolfie2007/mindy)** is a little SVG mascot for React. You can [play with its eight moods](https://mindymascot.vercel.app) and tune how its eyes follow you.
 - **[Along.js](https://github.com/flakelabs/alongjs)** shortens animations when you repeat an action and brings them back after a pause.
 - **The Listener** is a survival horror game we’re building in Unreal Engine. Even answering a call for help can give away your location.
-
-<details>
-<summary>GitHub activity</summary>
-
-![Current and longest streaks](./streak.svg)
-![Languages by bytes](./langs.svg)
-![One character per day](./year.svg)
-
-</details>
