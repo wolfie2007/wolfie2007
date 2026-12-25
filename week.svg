@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 218" role="img">
-<title>Dec 18 – Dec 24 · 144 contributions</title>
+<title>Dec 19 – Dec 25 · 144 contributions</title>
 <style>
 text{font:17px Arial,sans-serif;fill:#a7afbf}
 .big{font-size:62px;font-weight:600;letter-spacing:-3px;fill:#fafafa}
@@ -12,26 +12,26 @@ text{font:17px Arial,sans-serif;fill:#a7afbf}
 <rect width="760" height="218" rx="18" fill="#101218"/>
 
 <text x="28" y="39" class="label">144 contributions</text>
-<text x="732" y="39" text-anchor="end">Dec 18 – Dec 24</text>
-<rect x="57.3" y="169" width="42" height="3" rx="3" fill="#464958"/>
-<text x="78.3" y="159" text-anchor="middle">0</text>
-<text x="78.3" y="200" text-anchor="middle">Fri</text>
-<rect x="157.9" y="167.2" width="42" height="4.8" rx="3" fill="#a5aeff"/>
-<text x="178.9" y="157.2" text-anchor="middle">1</text>
-<text x="178.9" y="200" text-anchor="middle">Sat</text>
-<rect x="258.4" y="92.1" width="42" height="79.9" rx="3" fill="#a5aeff"/>
-<text x="279.4" y="82.1" text-anchor="middle">43</text>
-<text x="279.4" y="200" text-anchor="middle">Sun</text>
-<rect x="359" y="85" width="42" height="87" rx="3" fill="#fafafa"/>
-<text x="380" y="75" text-anchor="middle">47</text>
-<text x="380" y="200" text-anchor="middle">Mon</text>
-<rect x="459.6" y="106.4" width="42" height="65.6" rx="3" fill="#a5aeff"/>
-<text x="480.6" y="96.4" text-anchor="middle">35</text>
-<text x="480.6" y="200" text-anchor="middle">Tue</text>
-<rect x="560.1" y="142.2" width="42" height="29.8" rx="3" fill="#a5aeff"/>
-<text x="581.1" y="132.2" text-anchor="middle">15</text>
-<text x="581.1" y="200" text-anchor="middle">Wed</text>
-<rect x="660.7" y="163.6" width="42" height="8.4" rx="3" fill="#a5aeff"/>
-<text x="681.7" y="153.6" text-anchor="middle">3</text>
-<text x="681.7" y="200" text-anchor="middle">Thu</text>
+<text x="732" y="39" text-anchor="end">Dec 19 – Dec 25</text>
+<rect x="57.3" y="167.2" width="42" height="4.8" rx="3" fill="#a5aeff"/>
+<text x="78.3" y="157.2" text-anchor="middle">1</text>
+<text x="78.3" y="200" text-anchor="middle">Sat</text>
+<rect x="157.9" y="92.1" width="42" height="79.9" rx="3" fill="#a5aeff"/>
+<text x="178.9" y="82.1" text-anchor="middle">43</text>
+<text x="178.9" y="200" text-anchor="middle">Sun</text>
+<rect x="258.4" y="85" width="42" height="87" rx="3" fill="#fafafa"/>
+<text x="279.4" y="75" text-anchor="middle">47</text>
+<text x="279.4" y="200" text-anchor="middle">Mon</text>
+<rect x="359" y="106.4" width="42" height="65.6" rx="3" fill="#a5aeff"/>
+<text x="380" y="96.4" text-anchor="middle">35</text>
+<text x="380" y="200" text-anchor="middle">Tue</text>
+<rect x="459.6" y="142.2" width="42" height="29.8" rx="3" fill="#a5aeff"/>
+<text x="480.6" y="132.2" text-anchor="middle">15</text>
+<text x="480.6" y="200" text-anchor="middle">Wed</text>
+<rect x="560.1" y="163.6" width="42" height="8.4" rx="3" fill="#a5aeff"/>
+<text x="581.1" y="153.6" text-anchor="middle">3</text>
+<text x="581.1" y="200" text-anchor="middle">Thu</text>
+<rect x="660.7" y="169" width="42" height="3" rx="3" fill="#464958"/>
+<text x="681.7" y="159" text-anchor="middle">0</text>
+<text x="681.7" y="200" text-anchor="middle">Fri</text>
 </svg>

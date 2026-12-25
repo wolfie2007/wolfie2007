@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 218" role="img">
-<title>Nov 25 – Dec 24 · 200 contributions</title>
+<title>Nov 26 – Dec 25 · 194 contributions</title>
 <style>
 text{font:17px Arial,sans-serif;fill:#a7afbf}
 .big{font-size:62px;font-weight:600;letter-spacing:-3px;fill:#fafafa}
@@ -11,14 +11,14 @@ text{font:17px Arial,sans-serif;fill:#a7afbf}
 </style>
 <rect width="760" height="218" rx="18" fill="#101218"/>
 
-<text x="28" y="39" class="label">200 contributions</text>
-<text x="732" y="39" text-anchor="end">Nov 25 – Dec 24</text>
-<rect x="32.9" y="158.3" width="13.6" height="13.7" rx="3" fill="#a5aeff"/>
-<text x="39.7" y="148.3" text-anchor="middle">6</text>
+<text x="28" y="39" class="label">194 contributions</text>
+<text x="732" y="39" text-anchor="end">Nov 26 – Dec 25</text>
+<rect x="32.9" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
 
 <rect x="56.4" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
 
-<text x="63.2" y="200" text-anchor="middle">Nov 26</text>
+<text x="63.2" y="200" text-anchor="middle">Nov 27</text>
 <rect x="79.9" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
 
 
@@ -28,8 +28,8 @@ text{font:17px Arial,sans-serif;fill:#a7afbf}
 <rect x="126.8" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
 
 
-<rect x="150.3" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
-
+<rect x="150.3" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
+<text x="157.1" y="157.2" text-anchor="middle">1</text>
 
 <rect x="173.7" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
 <text x="180.5" y="157.2" text-anchor="middle">1</text>
@@ -39,68 +39,68 @@ text{font:17px Arial,sans-serif;fill:#a7afbf}
 
 <rect x="220.7" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
 <text x="227.5" y="157.2" text-anchor="middle">1</text>
-<text x="227.5" y="200" text-anchor="middle">Dec 3</text>
+<text x="227.5" y="200" text-anchor="middle">Dec 4</text>
 <rect x="244.1" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
 <text x="250.9" y="157.2" text-anchor="middle">1</text>
 
-<rect x="267.6" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
-<text x="274.4" y="157.2" text-anchor="middle">1</text>
-
-<rect x="291.1" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+<rect x="267.6" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
 
 
-<rect x="314.5" y="163.6" width="13.6" height="8.4" rx="3" fill="#a5aeff"/>
-<text x="321.3" y="153.6" text-anchor="middle">3</text>
+<rect x="291.1" y="163.6" width="13.6" height="8.4" rx="3" fill="#a5aeff"/>
+<text x="297.9" y="153.6" text-anchor="middle">3</text>
 
-<rect x="338" y="156.5" width="13.6" height="15.5" rx="3" fill="#a5aeff"/>
-<text x="344.8" y="146.5" text-anchor="middle">7</text>
+<rect x="314.5" y="156.5" width="13.6" height="15.5" rx="3" fill="#a5aeff"/>
+<text x="321.3" y="146.5" text-anchor="middle">7</text>
 
-<rect x="361.5" y="163.6" width="13.6" height="8.4" rx="3" fill="#a5aeff"/>
-<text x="368.3" y="153.6" text-anchor="middle">3</text>
+<rect x="338" y="163.6" width="13.6" height="8.4" rx="3" fill="#a5aeff"/>
+<text x="344.8" y="153.6" text-anchor="middle">3</text>
 
-<rect x="384.9" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
-
-<text x="391.7" y="200" text-anchor="middle">Dec 10</text>
-<rect x="408.4" y="156.5" width="13.6" height="15.5" rx="3" fill="#a5aeff"/>
-<text x="415.2" y="146.5" text-anchor="middle">7</text>
-
-<rect x="431.9" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
-<text x="438.7" y="157.2" text-anchor="middle">1</text>
-
-<rect x="455.3" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+<rect x="361.5" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
 
 
-<rect x="478.8" y="142.2" width="13.6" height="29.8" rx="3" fill="#a5aeff"/>
-<text x="485.6" y="132.2" text-anchor="middle">15</text>
+<rect x="384.9" y="156.5" width="13.6" height="15.5" rx="3" fill="#a5aeff"/>
+<text x="391.7" y="146.5" text-anchor="middle">7</text>
+<text x="391.7" y="200" text-anchor="middle">Dec 11</text>
+<rect x="408.4" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
+<text x="415.2" y="157.2" text-anchor="middle">1</text>
 
-<rect x="502.3" y="156.5" width="13.6" height="15.5" rx="3" fill="#a5aeff"/>
-<text x="509.1" y="146.5" text-anchor="middle">7</text>
+<rect x="431.9" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
+
+<rect x="455.3" y="142.2" width="13.6" height="29.8" rx="3" fill="#a5aeff"/>
+<text x="462.1" y="132.2" text-anchor="middle">15</text>
+
+<rect x="478.8" y="156.5" width="13.6" height="15.5" rx="3" fill="#a5aeff"/>
+<text x="485.6" y="146.5" text-anchor="middle">7</text>
+
+<rect x="502.3" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
+<text x="509.1" y="157.2" text-anchor="middle">1</text>
 
 <rect x="525.7" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
 <text x="532.5" y="157.2" text-anchor="middle">1</text>
 
-<rect x="549.2" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
-<text x="556" y="157.2" text-anchor="middle">1</text>
-<text x="556" y="200" text-anchor="middle">Dec 17</text>
-<rect x="572.7" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+<rect x="549.2" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
 
+<text x="556" y="200" text-anchor="middle">Dec 18</text>
+<rect x="572.7" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
+<text x="579.5" y="157.2" text-anchor="middle">1</text>
 
-<rect x="596.1" y="167.2" width="13.6" height="4.8" rx="3" fill="#a5aeff"/>
-<text x="602.9" y="157.2" text-anchor="middle">1</text>
+<rect x="596.1" y="92.1" width="13.6" height="79.9" rx="3" fill="#a5aeff"/>
+<text x="602.9" y="82.1" text-anchor="middle">43</text>
 
-<rect x="619.6" y="92.1" width="13.6" height="79.9" rx="3" fill="#a5aeff"/>
-<text x="626.4" y="82.1" text-anchor="middle">43</text>
+<rect x="619.6" y="85" width="13.6" height="87" rx="3" fill="#fafafa"/>
+<text x="626.4" y="75" text-anchor="middle">47</text>
 
-<rect x="643.1" y="85" width="13.6" height="87" rx="3" fill="#fafafa"/>
-<text x="649.9" y="75" text-anchor="middle">47</text>
+<rect x="643.1" y="106.4" width="13.6" height="65.6" rx="3" fill="#a5aeff"/>
+<text x="649.9" y="96.4" text-anchor="middle">35</text>
 
-<rect x="666.5" y="106.4" width="13.6" height="65.6" rx="3" fill="#a5aeff"/>
-<text x="673.3" y="96.4" text-anchor="middle">35</text>
+<rect x="666.5" y="142.2" width="13.6" height="29.8" rx="3" fill="#a5aeff"/>
+<text x="673.3" y="132.2" text-anchor="middle">15</text>
 
-<rect x="690" y="142.2" width="13.6" height="29.8" rx="3" fill="#a5aeff"/>
-<text x="696.8" y="132.2" text-anchor="middle">15</text>
-<text x="696.8" y="200" text-anchor="middle">Dec 23</text>
-<rect x="713.5" y="163.6" width="13.6" height="8.4" rx="3" fill="#a5aeff"/>
-<text x="720.3" y="153.6" text-anchor="middle">3</text>
+<rect x="690" y="163.6" width="13.6" height="8.4" rx="3" fill="#a5aeff"/>
+<text x="696.8" y="153.6" text-anchor="middle">3</text>
+<text x="696.8" y="200" text-anchor="middle">Dec 24</text>
+<rect x="713.5" y="169" width="13.6" height="3" rx="3" fill="#464958"/>
+
 
 </svg>
